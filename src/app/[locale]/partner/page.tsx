@@ -13,36 +13,36 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const BENEFITS = [
   {
-    title: "44 Proven, High-Margin SKUs",
+    title: "44 Signature Products",
     description:
-      "A complete portfolio spanning impulse cones, chocolate nut bars, mini cups, biscuit sandwiches, and family sharing tubs that drive reliable repeat footfall.",
+      "A complete assortment spanning cones, chocolate nut bars, cups, biscuit sandwiches, and family tubs suited for shops, cafes, and supermarkets.",
     icon: "📈",
   },
   {
-    title: "Guaranteed -18°C Cold Chain",
+    title: "Refrigerated Delivery",
     description:
-      "Our dedicated refrigerated fleet delivers weekly across Tashkent, Samarkand, and major regions, guaranteeing product integrity right to your doorstep.",
+      "Our cold-chain logistics network serves Tashkent, Samarkand, and surrounding regions with temperature-controlled transport.",
     icon: "🚛",
   },
   {
-    title: "Branded Freezers & Point-of-Sale",
+    title: "Retail Display Support",
     description:
-      "Qualified retail partners receive branded Dairy Classic glass-top display freezers, eye-catching price tags, and promotional marketing materials at zero upfront cost.",
+      "Discuss branded display freezer options and point-of-sale materials suited to your store space directly with our wholesale team.",
     icon: "❄️",
   },
   {
-    title: "Flexible Terms & Direct Support",
+    title: "Direct Wholesale Support",
     description:
-      "Work directly with our factory account managers. Enjoy reliable inventory availability, promotional co-funding, and transparent wholesale pricing.",
+      "Work directly with our Tashkent and Samarkand wholesale teams for straightforward ordering, stock planning, and pricing inquiries.",
     icon: "🤝",
   },
 ];
 
 const CITIES = [
-  { name: "Tashkent City & Region", hub: "Central Factory & Same-Day Replenishment", status: "Active Daily" },
-  { name: "Samarkand Hub", hub: "Regional Cold Logistics Terminal", status: "Active Daily" },
-  { name: "Bukhara & Navoi", hub: "Bi-Weekly Scheduled Refrigerated Runs", status: "Active" },
-  { name: "Fergana Valley (Andijan, Namangan)", hub: "Weekly Direct Fleet Distribution", status: "Active" },
+  { name: "Tashkent City & Region", hub: "Central Factory & Wholesale Hub", status: "Active" },
+  { name: "Samarkand Hub", hub: "Regional Distribution Hub", status: "Active" },
+  { name: "Bukhara & Navoi", hub: "Scheduled Regional Delivery", status: "Active" },
+  { name: "Fergana Valley (Andijan, Namangan)", hub: "Regional Wholesale Distribution", status: "Active" },
 ];
 
 export default async function PartnerPage() {
@@ -87,12 +87,12 @@ export default async function PartnerPage() {
             <p className="mt-1 font-display text-xs font-semibold text-muted uppercase tracking-wider">Ice Cream Flavours</p>
           </div>
           <div className="rounded-3xl border border-line/60 bg-white p-6 text-center shadow-xs">
-            <span className="font-display text-3xl sm:text-4xl font-extrabold text-primary">-18°C</span>
-            <p className="mt-1 font-display text-xs font-semibold text-muted uppercase tracking-wider">Cold Chain Fleet</p>
+            <span className="font-display text-3xl sm:text-4xl font-extrabold text-primary">1996</span>
+            <p className="mt-1 font-display text-xs font-semibold text-muted uppercase tracking-wider">Founded in Tashkent</p>
           </div>
           <div className="rounded-3xl border border-line/60 bg-white p-6 text-center shadow-xs">
-            <span className="font-display text-3xl sm:text-4xl font-extrabold text-accent">100%</span>
-            <p className="mt-1 font-display text-xs font-semibold text-muted uppercase tracking-wider">Real Milk Quality</p>
+            <span className="font-display text-3xl sm:text-4xl font-extrabold text-accent">6</span>
+            <p className="mt-1 font-display text-xs font-semibold text-muted uppercase tracking-wider">Product Categories</p>
           </div>
         </div>
 

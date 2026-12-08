@@ -14,18 +14,18 @@ export async function generateMetadata(): Promise<Metadata> {
 const ARTICLES = [
   {
     slug: "fresh-milk-process",
-    title: "How We Make Ice Cream with 100% Real Fresh Milk",
+    title: "How We Make Ice Cream with Fresh Dairy Milk",
     tag: "Behind the Scenes",
     date: "November 2026",
     readTime: "4 min read",
     author: "Dairy Classic Master Churner",
     image: "/images/story/factory.webp",
     excerpt:
-      "A behind-the-scenes look inside our modern Tashkent plant, where fresh morning milk is churned into delicious, creamy ice cream without artificial powders or shortcuts.",
+      "A behind-the-scenes look inside our modern Tashkent plant, where fresh morning milk is churned into delicious, creamy ice cream.",
     content: [
-      "Every morning at 5:00 AM, refrigerated milk tankers arrive at our Tashkent processing center directly from regional dairy farms. Before a single drop enters our churn, each shipment undergoes rigorous lab testing for purity, butterfat content, and natural freshness.",
-      "Unlike mass-market brands that rehydrate skim milk powder with palm oil, Dairy Classic pasteurizes real liquid whole milk. This preserves natural milk sugars and delicate proteins, giving our ice creams their signature velvety mouthfeel.",
-      "The milk is slowly blended with pure cream, natural fruit purees, and pure cane sugar before passing through our gentle continuous freezers at precisely -5°C, ensuring microscopic ice crystals for optimal smoothness.",
+      "Every morning, refrigerated milk tankers arrive at our Tashkent processing center from regional dairy farms. Before entering our churn, each batch undergoes careful lab checks for freshness and quality.",
+      "Dairy Classic pasteurizes fresh liquid milk and blends it with rich cream to preserve natural dairy flavour and give our ice creams their signature velvety mouthfeel.",
+      "The milk is slowly blended with cream, fruit purees, and sugar before passing through our continuous freezers at precisely -5°C, ensuring smooth, fine ice crystals.",
     ],
   },
   {
@@ -37,11 +37,11 @@ const ARTICLES = [
     author: "Product Innovation Team",
     image: "/images/scenes/creamica-burst.webp",
     excerpt:
-      "Discover why real cocoa butter and freshly roasted peanuts give our SuperChoc, Vega, and Sandwich their signature crisp, satisfying bite.",
+      "Discover how smooth chocolate coatings and roasted peanuts give our SuperChoc, Vega, and Sandwich their signature crisp, satisfying bite.",
     content: [
-      "There is nothing quite as satisfying as the sound and feel of biting into a chocolate shell that shatters cleanly before melting luxuriously on your tongue.",
-      "The secret lies in the fat composition. We use pure cocoa butter coatings rather than hydrogenated vegetable oils. Cocoa butter has a sharp melting point right at body temperature (36°C), so the shell remains snappy when cold but dissolves smoothly upon contact.",
-      "Every morning, fresh peanuts are dry-roasted in small batches at 160°C until golden brown and aromatic. They are immediately folded into our warm chocolate bath, ensuring that every nut in SuperChoc and Golden Fantasy stays crispy and never becomes soggy.",
+      "There is nothing quite as satisfying as the sound and feel of biting into a chocolate shell that snaps cleanly before melting smoothly on your tongue.",
+      "The secret lies in careful tempering and rich cocoa coatings formulated to stay snappy when cold and dissolve smoothly upon contact.",
+      "Fresh peanuts are roasted in small batches until golden brown and aromatic, then folded into our chocolate bath so every nut in SuperChoc and Golden Fantasy stays crisp.",
     ],
   },
   {

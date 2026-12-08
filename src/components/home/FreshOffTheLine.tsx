@@ -34,8 +34,8 @@ export function FreshOffTheLine() {
         });
       });
 
-      // Pinned horizontal scroll (both mobile and desktop)
-      mm.add(MQ.motion, () => {
+      // Pinned horizontal scroll on desktop (`>= 768px`); native swipe carousel on mobile (`< 768px`)
+      mm.add(`${MQ.motion} and ${MQ.desktop}`, () => {
         const track = q<HTMLElement>("[data-track]")[0];
         const pinEl = q<HTMLElement>("[data-pin]")[0];
         const progressEl = q<HTMLElement>("[data-progress]")[0];
@@ -72,7 +72,24 @@ export function FreshOffTheLine() {
             0,
           );
         }
+      });
 
+      // Mobile / reduced-motion: sync progress bar with native horizontal swipe scroll
+      mm.add(`${MQ.mobile}, ${MQ.reduced}`, () => {
+        const track = q<HTMLElement>("[data-track]")[0];
+        const progressEl = q<HTMLElement>("[data-progress]")[0];
+        if (!track || !progressEl) return;
+        const update = () => {
+          const max = Math.max(track.scrollWidth - track.clientWidth, 1);
+          const ratio = Math.min(1, Math.max(0.12, track.scrollLeft / max));
+          progressEl.style.transform = `scaleX(${ratio})`;
+        };
+        update();
+        track.addEventListener("scroll", update, { passive: true });
+        return () => track.removeEventListener("scroll", update);
+      });
+
+      mm.add(MQ.motion, () => {
         // Animate badges on section reveal
         gsap.from(q("[data-badge]"), {
           scale: 0,
@@ -82,7 +99,7 @@ export function FreshOffTheLine() {
           ease: "back.out(2.2)",
           scrollTrigger: {
             trigger: root.current,
-            start: "top 70%",
+            start: "top 75%",
             once: true,
           },
         });
@@ -91,25 +108,25 @@ export function FreshOffTheLine() {
     { scope: root },
   );
 
-  const scrollPrev = () => {
+  const scrollByCard = (dir: -1 | 1) => {
     const track = root.current?.querySelector<HTMLElement>("[data-track]");
     if (!track) return;
     const card = track.querySelector<HTMLElement>("[data-card]");
     const width = card ? card.offsetWidth + 16 : 320;
-    window.scrollBy({ top: -width, behavior: "smooth" });
+    const isPinned = window.matchMedia(`${MQ.motion} and ${MQ.desktop}`).matches;
+    if (isPinned) {
+      window.scrollBy({ top: dir * width, behavior: "smooth" });
+    } else {
+      track.scrollBy({ left: dir * width, behavior: "smooth" });
+    }
   };
 
-  const scrollNext = () => {
-    const track = root.current?.querySelector<HTMLElement>("[data-track]");
-    if (!track) return;
-    const card = track.querySelector<HTMLElement>("[data-card]");
-    const width = card ? card.offsetWidth + 16 : 320;
-    window.scrollBy({ top: width, behavior: "smooth" });
-  };
+  const scrollPrev = () => scrollByCard(-1);
+  const scrollNext = () => scrollByCard(1);
 
   return (
     <section ref={root} aria-labelledby="fresh-title" className="bg-bg">
-      <div data-pin className="flex min-h-[100svh] h-[100svh] flex-col justify-center gap-6 sm:gap-8 overflow-hidden py-6 sm:py-10 wide:h-[100svh] wide:py-0 wide:pt-[calc(var(--header-h)*0.6)]">
+      <div data-pin className="flex flex-col justify-center gap-6 sm:gap-8 overflow-hidden py-16 sm:py-20 md:min-h-[100svh] md:h-[100svh] md:py-0 md:pt-[calc(var(--header-h)*0.6)]">
         <div className="container-x flex flex-wrap items-end justify-between gap-4 sm:gap-6">
           <div>
             <p className="eyebrow">{t("eyebrow")}</p>
@@ -148,13 +165,13 @@ export function FreshOffTheLine() {
         <ul
           data-track
           data-lenis-prevent
-          className="flex w-max gap-4 sm:gap-5 px-[var(--gutter)] pb-4 will-change-transform wide:gap-8 overflow-visible"
+          className="flex w-full gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-[var(--gutter)] px-[var(--gutter)] pb-4 will-change-transform [&::-webkit-scrollbar]:hidden md:w-max md:gap-8 md:overflow-visible md:snap-none"
         >
           {fresh.map((p, i) => (
             <li
               key={p.slug}
               data-card
-              className="relative flex w-[82vw] max-w-[340px] shrink-0 flex-col overflow-hidden rounded-[var(--radius-lg)] p-5 sm:p-6 wide:w-[min(28vw,400px)] wide:p-7"
+              className="relative flex w-[82vw] max-w-[340px] shrink-0 snap-start flex-col overflow-hidden rounded-[var(--radius-lg)] p-5 sm:p-6 md:w-[min(28vw,400px)] md:p-7"
               style={{ background: tints[i % tints.length] }}
             >
               <div className="flex items-center justify-between">

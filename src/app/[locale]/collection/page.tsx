@@ -28,7 +28,7 @@ export default async function CollectionPage() {
             {t("collection.title")}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-            Explore all 44 flavours made with 100% fresh milk, pure chocolate, and natural ingredients in Tashkent since 1996.
+            Explore all 44 flavours made with fresh dairy milk, rich chocolate, and quality ingredients in Tashkent since 1996.
           </p>
         </div>
 

@@ -131,7 +131,7 @@ export default async function ProductDetailPage({ params }: Props) {
             <div className="mt-8 grid grid-cols-2 gap-4 border-y border-line py-6 max-w-xl">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-muted font-display">Crafted With</p>
-                <p className="mt-1 text-sm font-semibold text-primary">100% Fresh Milk</p>
+                <p className="mt-1 text-sm font-semibold text-primary">Fresh Dairy Milk</p>
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-muted font-display">Origin</p>
@@ -143,7 +143,7 @@ export default async function ProductDetailPage({ params }: Props) {
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-muted font-display">Standard</p>
-                <p className="mt-1 text-sm font-semibold text-primary">ISO & Halal Certified</p>
+                <p className="mt-1 text-sm font-semibold text-primary">Hygienic Production</p>
               </div>
             </div>
 

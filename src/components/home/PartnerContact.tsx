@@ -64,7 +64,7 @@ export function PartnerContact() {
               <div>
                 <dt className="sr-only">{t("statDaily")}</dt>
                 <dd className="font-display text-[clamp(1.05rem,2.3vw,2.2rem)] leading-none whitespace-nowrap font-extrabold text-primary">
-                  <CountUp to={80000} group suffix=" L" />
+                  <CountUp to={44} />
                 </dd>
                 <dd aria-hidden className="mt-2 text-sm leading-snug text-muted">{t("statDaily")}</dd>
               </div>
@@ -78,7 +78,7 @@ export function PartnerContact() {
               <div>
                 <dt className="sr-only">{t("statFirst")}</dt>
                 <dd className="font-display text-[clamp(1.05rem,2.3vw,2.2rem)] leading-none whitespace-nowrap font-extrabold text-accent-ink">
-                  <CountUp to={1} prefix="#" duration={1.2} />
+                  <CountUp to={6} duration={1.2} />
                 </dd>
                 <dd aria-hidden className="mt-2 text-sm leading-snug text-muted">{t("statFirst")}</dd>
               </div>

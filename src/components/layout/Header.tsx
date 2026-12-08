@@ -49,7 +49,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
     <TransitionLink
       href={href}
       aria-current={pathname.startsWith(href) ? "page" : undefined}
-      className="link-draw font-display text-[0.92rem] font-semibold text-primary"
+      className="header-nav-link link-draw font-display text-[0.92rem] font-semibold text-primary transition-colors duration-300"
     >
       {label}
     </TransitionLink>
@@ -96,7 +96,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
             aria-expanded={menuOpen}
             aria-controls="site-menu"
             aria-label={menuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
-            className="group flex h-11 items-center gap-3 rounded-full bg-primary pr-2 pl-4 text-[var(--color-on-primary)] transition-shadow duration-300 hover:shadow-[var(--shadow-md)]"
+            className="header-menu-btn group flex h-11 items-center gap-3 rounded-full bg-primary pr-2 pl-4 text-[var(--color-on-primary)] transition-all duration-300 hover:shadow-[var(--shadow-md)]"
           >
             <span className="roll font-display text-sm font-semibold max-sm:hidden" aria-hidden>
               <span className="roll__inner">

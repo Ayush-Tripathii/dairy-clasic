@@ -24,6 +24,20 @@ export function IntroLoader() {
     if (!gone) lenis?.stop();
   }, [lenis, gone]);
 
+  // Safety timeout: guarantee the loader always dismisses even if GSAP is throttled (e.g. iOS Low Power Mode)
+  useEffect(() => {
+    const fallback = window.setTimeout(() => {
+      try {
+        localStorage.setItem(INTRO_KEY, "1");
+      } catch {}
+      document.documentElement.classList.add("intro-seen");
+      finish();
+      lenisRef.current?.start();
+      setGone(true);
+    }, 1700);
+    return () => window.clearTimeout(fallback);
+  }, [finish]);
+
   useGSAP(
     () => {
       const el = root.current;

@@ -29,39 +29,39 @@ const MILESTONES = [
     year: "2014",
     title: "Signature Bars & Cones Launch",
     description:
-      "Created Uzbekistan's favorite crunch with SuperChoc, Vega, and the crispy Golden Fantasy waffle cone line, introducing pure cocoa butter coatings and farm-roasted peanuts.",
+      "Created Uzbekistan's favourite crunch with SuperChoc, Vega, and the crispy Golden Fantasy waffle cone line, pairing smooth chocolate coatings with roasted peanuts.",
   },
   {
     year: "2020",
     title: "Nationwide Cold Fleet",
     description:
-      "Expanded our dedicated refrigerated fleet across Uzbekistan, guaranteeing temperature-controlled delivery at -18°C from Tashkent to Samarkand, Bukhara, and beyond.",
+      "Expanded our refrigerated delivery network across Uzbekistan, supporting temperature-controlled transport from Tashkent to Samarkand, Bukhara, and beyond.",
   },
   {
     year: "2026",
     title: "Celebrating 30 Years & 44 Flavours",
     description:
-      "Today, Dairy Classic produces 44 distinctive ice creams across 6 categories, trusted by thousands of grocery stores, cafes, and millions of families every year.",
+      "Today, Dairy Classic produces 44 distinctive ice creams across 6 categories, enjoyed by families and retail partners across Uzbekistan.",
   },
 ];
 
 const PILLARS = [
   {
-    title: "100% Real Fresh Milk",
+    title: "Fresh Dairy Milk",
     description:
-      "We never use artificial milk substitutes or cheap oils. Our ice cream begins with fresh morning dairy collected daily from trusted local farms.",
+      "Our ice cream begins with fresh dairy milk and creamy ingredients carefully selected for a smooth, rich texture in every scoop.",
     icon: "🥛",
   },
   {
-    title: "Pure Cocoa & Roasted Peanuts",
+    title: "Rich Chocolate & Roasted Nuts",
     description:
-      "From genuine Belgian cocoa butter to golden freshly roasted peanuts, our toppings and swirls deliver an unmistakable artisan crunch in every bite.",
+      "From smooth chocolate coatings to golden roasted peanuts, our toppings and swirls deliver a satisfying crunch in every bite.",
     icon: "🍫",
   },
   {
-    title: "Certified Modern Facility",
+    title: "Modern Tashkent Facility",
     description:
-      "Every batch is crafted under international food safety standards (HACCP / ISO) in our ultra-clean, temperature-monitored facility in Tashkent.",
+      "Every batch is crafted with strict hygiene and temperature-controlled production at our modern facility in Tashkent.",
     icon: "🏆",
   },
 ];
@@ -112,8 +112,8 @@ export default async function OurStoryPage() {
               <span className="rounded-full bg-accent px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
                 Made in Tashkent
               </span>
-              <h2 className="font-display text-2xl sm:text-3xl font-extrabold mt-3">
-                Crafted with Real Milk & Pure Ingredients Since 1996
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] mt-3">
+                Crafted with Fresh Dairy Milk Since 1996
               </h2>
             </div>
           </div>
@@ -173,7 +173,7 @@ export default async function OurStoryPage() {
             <span className="text-accent font-display text-sm font-bold uppercase tracking-wider">
               Taste the Tradition
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold mt-2">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">
               Explore Our 44 Signature Flavours
             </h2>
             <p className="mt-2 text-white/80 max-w-lg text-sm sm:text-base">

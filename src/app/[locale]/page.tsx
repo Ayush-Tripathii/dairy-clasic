@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import { Hero } from "@/components/home/Hero";
 import { ThirtyYears } from "@/components/home/ThirtyYears";
 import { ProductMarquee } from "@/components/home/ProductMarquee";
-import { FlavourWheel } from "@/components/home/FlavourWheel";
 import { Collection } from "@/components/home/Collection";
 import { FreshOffTheLine } from "@/components/home/FreshOffTheLine";
 import { Blog } from "@/components/home/Blog";
@@ -27,7 +26,6 @@ export default function HomePage() {
     <>
       <Hero />
       <ProductMarquee />
-      <FlavourWheel />
       <Collection />
       <FreshOffTheLine />
       <Blog />

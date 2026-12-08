@@ -16,7 +16,7 @@ export function LangSwitch({ className = "" }: { className?: string }) {
 
   return (
     <nav aria-label={t("language")} className={className}>
-      <ul className="relative inline-flex rounded-full bg-white/70 p-1 shadow-[inset_0_0_0_1px_var(--color-line)] backdrop-blur">
+      <ul className="relative inline-flex rounded-full bg-white/85 p-1 shadow-[inset_0_0_0_1px_var(--color-line)] backdrop-blur">
         <span
           aria-hidden
           className="absolute top-1 bottom-1 left-1 w-10 rounded-full bg-primary transition-transform duration-500 ease-soft"

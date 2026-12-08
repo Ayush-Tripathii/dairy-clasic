@@ -21,5 +21,5 @@ export const useIntro = () => useContext(IntroContext);
 
 export const INTRO_KEY = "dc-intro-seen";
 
-/** Runs in <head> before paint: hides the loader for returning visitors and flags JS. */
-export const introHeadScript = `(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('${INTRO_KEY}')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro-seen')}catch(e){d.classList.add('intro-seen')}})();`;
+/** Runs in <head> before paint: hides the loader for returning visitors, flags JS, and adds a 2.2s failsafe. */
+export const introHeadScript = `(function(){var d=document.documentElement;d.classList.add('js');try{if(localStorage.getItem('${INTRO_KEY}')||matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('intro-seen');return;}}catch(e){d.classList.add('intro-seen');return;}setTimeout(function(){d.classList.add('intro-seen');},2200);})();`;

@@ -13,15 +13,15 @@ const FAQ_GROUPS = [
     items: [
       {
         q: "What kind of milk does Dairy Classic use in its ice cream?",
-        a: "We use 100% real, fresh liquid milk and pure dairy cream collected daily from regional farms in Uzbekistan. We never use reconstituted milk powders, artificial milk solids, or hydrogenated palm oils.",
+        a: "We craft our ice cream with fresh liquid dairy milk and cream sourced from regional dairy suppliers in Uzbekistan.",
       },
       {
-        q: "Are Dairy Classic ice creams Halal certified?",
-        a: "Yes. All Dairy Classic ingredients, processing facilities, and manufacturing methods follow strict Halal food guidelines. Our chocolate contains pure cocoa butter and our vanilla is alcohol-free.",
+        q: "How are Dairy Classic ingredients selected?",
+        a: "Our ingredients and production processes are selected with care for food safety and quality, using rich cocoa coatings and alcohol-free vanilla flavouring.",
       },
       {
         q: "Where is Dairy Classic ice cream made?",
-        a: "All 44 of our ice cream flavours are made in our modern, certified facility in Tashkent, Uzbekistan, operating continuously since 1996 under strict HACCP and ISO food quality standards.",
+        a: "All 44 of our ice cream flavours are made at our modern, temperature-monitored facility in Tashkent, Uzbekistan, operating since 1996.",
       },
     ],
   },
@@ -55,7 +55,7 @@ const FAQ_GROUPS = [
       },
       {
         q: "Do you supply cafes, restaurants, and catering events?",
-        a: "Yes. We offer 1-litre family tubs (Belgian Chocolate, Pistachio Delight, French Vanilla, Mango) and multi-layer Cassatta cakes that are ideal for dessert menus and celebratory banquets.",
+        a: "Yes. We offer 1-litre family tubs (Premium Chocolate, Pistachio, French Vanilla, Mango) and multi-layer Cassatta cakes that are ideal for dessert menus and celebrations.",
       },
     ],
   },

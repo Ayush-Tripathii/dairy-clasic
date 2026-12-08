@@ -45,7 +45,37 @@
     "ctaPrimary": "Kolleksiyani ko‘rish",
     "ctaSecondary": "Hamkor bo‘lish",
     "scroll": "Pastga",
-    "no": "№"
+    "no": "№",
+    "slides": [
+      {
+        "id": "choco-vega",
+        "title": "Har bir tishlamdada sof lazzat.",
+        "subtitle": "1996-yildan beri Toshkentda tayyorlanadi.",
+        "cta": "Mahsulotlarni ko‘rish",
+        "productLabel": "Vega · Shokolad va qovurilgan yeryong‘oq"
+      },
+      {
+        "id": "classic-trio",
+        "title": "Sevimli ta’mingizni toping.",
+        "subtitle": "Qaymoqli klassika va yangi sevimli ta’mlar.",
+        "cta": "Muzqaymoqlarimiz",
+        "productLabel": "Golden Fantasy · French Vanilla · Vega"
+      },
+      {
+        "id": "berry-range",
+        "title": "Muzqaymoqdan lazzatlanishning boy usuli.",
+        "subtitle": "Yorqin ta’mlar, mayin tekstura, unutilmas lazzat.",
+        "cta": "Turkumga o‘tish",
+        "productLabel": "Delizia · Swirls Raspberry"
+      },
+      {
+        "id": "pistachio-moments",
+        "title": "Eng shirin lahzalaringiz uchun yaratilgan.",
+        "subtitle": "Tabiiy sut. Boy ta’m. Oddiy quvonch.",
+        "cta": "Kolleksiyani kashf eting",
+        "productLabel": "Pistachio · Oilaviy idish va eskimo"
+      }
+    ]
   },
   "whatsapp": {
     "label": "WhatsApp",
@@ -133,7 +163,7 @@
         "tag": "Ishlab chiqarish",
         "date": "Noyabr 2026",
         "readTime": "4 daqiqa",
-        "title": "Qanday qilib 100% tabiiy sutdan muzqaymoq tayyorlaymiz",
+        "title": "Qanday qilib yangi sutdan muzqaymoq tayyorlaymiz",
         "excerpt": "Toshkentdagi zamonaviy fabrikamizda tonggi yangi sut qanday qilib mazali va qaymoqli muzqaymoqqa aylanishini bilib oling."
       },
       "chocolate-crunch-secret": {
@@ -180,9 +210,9 @@
     "eyebrow": "Ulgurji savdo",
     "titleLines": ["Toshkentda tayyorlangan.", "Butun O‘zbekiston sevadi."],
     "body": "Biz butun O‘zbekiston bo‘ylab do‘konlar, muzqaymoq kafelari, kafelar va distribyutorlarni ta’minlaymiz — Toshkentdan Samarqandgacha.",
-    "statDaily": "litr kuniga",
-    "statSince": "yildan beri muzqaymoq tayyorlaymiz",
-    "statFirst": "xaridorlarning birinchi tanlovi",
+    "statDaily": "muzqaymoq ta’mi va turlari",
+    "statSince": "1996-yildan beri muzqaymoq tayyorlaymiz",
+    "statFirst": "mahsulot toifalari",
     "cta": "Ulgurji hamkor bo‘lish",
     "mapLabel": "Dairy Classic Toshkent va Samarqandda ko‘rsatilgan O‘zbekiston xaritasi",
     "tashkent": "Toshkent",
