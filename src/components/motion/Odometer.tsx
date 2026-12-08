@@ -80,11 +80,7 @@ export function Odometer({
       <span className="sr-only">{String(Math.round(value)).padStart(digits, "0")}</span>
       {startDigits.map((_, i) => (
         <span key={i} aria-hidden className="relative inline-block h-[1em] overflow-hidden" style={{ width: "0.68em" }}>
-          <span
-            data-reel
-            className="absolute top-0 left-0 flex w-full flex-col items-center will-change-transform"
-            style={{ transform: `translateY(${(-(startDigits[i] ?? 0) * 100) / ROWS}%)` }}
-          >
+          <span data-reel className="absolute top-0 left-0 flex w-full flex-col items-center will-change-transform">
             {Array.from({ length: ROWS }, (_, r) => (
               <span key={r} className="block h-[1em] leading-none">
                 {r % 10}

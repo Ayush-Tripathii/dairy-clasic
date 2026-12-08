@@ -55,7 +55,7 @@ export function IntroLoader() {
         },
       });
       tl.from("[data-intro-logo]", { autoAlpha: 0, scale: 0.9, duration: 0.45, ease: "power3.out" })
-        .from("[data-intro-year]", { autoAlpha: 0, y: 12, duration: 0.3, ease: "power3.out" }, 0.15)
+        .fromTo("[data-intro-year]", { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.15)
         .call(() => setYear(2026), [], 0.3)
         // Curtain lifts at 1.05s; let the page start its entrance as it goes.
         .call(finish, [], 1.05)
@@ -83,7 +83,7 @@ export function IntroLoader() {
         priority
         className="h-auto w-[92px]"
       />
-      <div data-intro-year className="font-display text-4xl font-bold text-primary">
+      <div data-intro-year style={{ visibility: "hidden" }} className="font-display text-4xl font-bold text-primary">
         <Odometer value={year} initial={1996} digits={4} duration={0.75} stagger={0.05} />
       </div>
     </div>
