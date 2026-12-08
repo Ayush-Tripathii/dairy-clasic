@@ -101,14 +101,14 @@ export function HeroClient({ slides, copy }: Props) {
     };
   }, [visual.theme]);
 
-  // Auto-advance slides every 4 seconds unless paused
+  // Auto-advance slides every 4.5 seconds (resets cleanly on manual slide change)
   useEffect(() => {
     if (userPaused) return;
-    const timer = setInterval(() => {
+    const timer = setTimeout(() => {
       setActiveIdx((prev) => (prev + 1) % count);
-    }, 4000);
-    return () => clearInterval(timer);
-  }, [userPaused, count]);
+    }, 4500);
+    return () => clearTimeout(timer);
+  }, [activeIdx, userPaused, count]);
 
   // Entrance animation on initial load
   useGSAP(
@@ -371,7 +371,7 @@ export function HeroClient({ slides, copy }: Props) {
       {/* Bottom Slider Controls Bar (centered pill dots on mobile; full controls on desktop) */}
       <div
         data-hero-enter
-        className="container-x relative z-20 flex flex-wrap items-center justify-center lg:justify-between gap-4 pb-5 lg:pb-8"
+        className="container-x relative z-30 flex flex-wrap items-center justify-center lg:justify-between gap-4 pb-5 lg:pb-8"
       >
         {/* Slide Number + Active Product Label (Desktop only) */}
         <div className="hidden lg:flex items-center gap-4">
@@ -411,7 +411,7 @@ export function HeroClient({ slides, copy }: Props) {
             type="button"
             onClick={prevSlide}
             aria-label="Previous slide"
-            className={`lg:hidden cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
+            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
               isDark
                 ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
                 : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"
@@ -456,7 +456,7 @@ export function HeroClient({ slides, copy }: Props) {
             type="button"
             onClick={nextSlide}
             aria-label="Next slide"
-            className={`lg:hidden cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
+            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
               isDark
                 ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
                 : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"

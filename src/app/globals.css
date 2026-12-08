@@ -363,6 +363,25 @@ img {
   }
 }
 
+@keyframes marquee-scroll {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+.marquee-track {
+  animation: marquee-scroll 36s linear infinite !important;
+  will-change: transform;
+}
+.marquee-track-reverse {
+  animation: marquee-scroll 40s linear infinite reverse !important;
+  will-change: transform;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-row]:hover .marquee-track,
+  [data-row]:focus-within .marquee-track {
+    animation-play-state: paused !important;
+  }
+}
+
 @keyframes marquee-pop {
   0% { opacity: 0; transform: translate(-50%, -50%) scale(0.55); }
   100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }

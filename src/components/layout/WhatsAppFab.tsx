@@ -47,12 +47,12 @@ export function WhatsAppFab() {
   }, [open]);
 
   return (
-    <div ref={root} className="fixed right-4 bottom-4 z-[80] flex flex-col items-end gap-3 md:right-6 md:bottom-6">
+    <div ref={root} className="pointer-events-none fixed right-4 bottom-4 z-[80] flex flex-col items-end gap-3 md:right-6 md:bottom-6">
       <div
         id="wa-panel"
         data-wa-panel
         style={{ visibility: "hidden" }}
-        className="w-64 origin-bottom-right rounded-[var(--radius-md)] bg-white p-3 shadow-[var(--shadow-lg)]"
+        className={`w-64 origin-bottom-right rounded-[var(--radius-md)] bg-white p-3 shadow-[var(--shadow-lg)] ${open ? "pointer-events-auto" : "pointer-events-none"}`}
       >
         <p className="px-2 pt-1 pb-2 font-display text-sm font-semibold text-primary">{t("whatsapp.title")}</p>
         <ul className="flex flex-col gap-1.5">
@@ -85,7 +85,7 @@ export function WhatsAppFab() {
         aria-expanded={open}
         aria-controls="wa-panel"
         aria-label={t("a11y.whatsappToggle")}
-        className="group flex h-14 items-center gap-0 overflow-hidden rounded-full bg-primary pr-4 pl-4 text-[var(--color-on-primary)] shadow-[var(--shadow-md)] transition-[gap,box-shadow] duration-500 ease-soft hover:gap-2.5 hover:shadow-[var(--shadow-lg)] focus-visible:gap-2.5"
+        className="pointer-events-auto group flex h-14 items-center gap-0 overflow-hidden rounded-full bg-primary pr-4 pl-4 text-[var(--color-on-primary)] shadow-[var(--shadow-md)] transition-[gap,box-shadow] duration-500 ease-soft hover:gap-2.5 hover:shadow-[var(--shadow-lg)] focus-visible:gap-2.5"
       >
         <WhatsAppGlyph className={`h-6 w-6 shrink-0 transition-transform duration-500 ease-soft ${open ? "rotate-[360deg]" : ""}`} />
         <span className="max-w-0 overflow-hidden font-display text-sm font-semibold whitespace-nowrap transition-[max-width] duration-500 ease-soft group-hover:max-w-28 group-focus-visible:max-w-28">

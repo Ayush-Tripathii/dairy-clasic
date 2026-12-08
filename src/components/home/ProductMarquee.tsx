@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { useCallback, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 import { MQ } from "@/lib/motion";
 import { productHref, products, type Product } from "@/lib/catalog";
 import { TransitionLink } from "@/components/ui/TransitionLink";
@@ -56,18 +55,25 @@ function Item({
 
 function Row({
   items,
-  dir,
+  reverse = false,
   onHoverStart,
   onHoverEnd,
 }: {
   items: Product[];
-  dir: 1 | -1;
+  reverse?: boolean;
   onHoverStart: (p: Product, el: HTMLElement) => void;
   onHoverEnd: () => void;
 }) {
   return (
-    <div data-row data-dir={dir} className="overflow-x-clip motion-reduce:overflow-x-auto">
-      <ul data-track className="flex w-max will-change-transform">
+    <div
+      data-row
+      className="overflow-x-clip"
+      onMouseLeave={onHoverEnd}
+    >
+      <ul
+        data-track
+        className={`marquee-track flex w-max ${reverse ? "marquee-track-reverse" : ""}`}
+      >
         {items.map((p) => (
           <Item key={p.slug} p={p} onHoverStart={onHoverStart} onHoverEnd={onHoverEnd} />
         ))}
@@ -80,7 +86,7 @@ function Row({
   );
 }
 
-/** §3 — two opposing rows; speed follows scroll velocity, direction flips with scroll direction. */
+/** §3 — two opposing infinite GPU-composited marquee rows with desktop hover circular preview. */
 export function ProductMarquee() {
   const t = useTranslations();
   const root = useRef<HTMLElement>(null);
@@ -104,91 +110,14 @@ export function ProductMarquee() {
     setHovered(null);
   }, []);
 
-  useGSAP(
-    () => {
-      const mm = gsap.matchMedia();
-      mm.add(MQ.motion, () => {
-        const ac = new AbortController();
-        const on = { signal: ac.signal };
-        const rows = gsap.utils.toArray<HTMLElement>("[data-row]", root.current).map((row) => {
-          const track = row.querySelector<HTMLElement>("[data-track]")!;
-          const state = { row, track, x: 0, dir: Number(row.dataset.dir), paused: false, half: track.scrollWidth / 2 };
-          row.addEventListener(
-            "pointerenter",
-            (e) => {
-              if (e.pointerType === "mouse") state.paused = true;
-            },
-            on,
-          );
-          row.addEventListener(
-            "pointerleave",
-            () => {
-              state.paused = false;
-              setHovered(null);
-            },
-            on,
-          );
-          row.addEventListener("focusin", () => (state.paused = true), on);
-          row.addEventListener("focusout", () => (state.paused = false), on);
-          return state;
-        });
-
-        let scrollDir = 1;
-        let boost = 0;
-        let active = true;
-        const io = new IntersectionObserver(
-          (entries) => {
-            if (entries[0]) active = entries[0].isIntersecting;
-          },
-          { rootMargin: "120px" },
-        );
-        if (root.current) io.observe(root.current);
-
-        const st = ScrollTrigger.create({
-          trigger: root.current,
-          start: "top bottom",
-          end: "bottom top",
-          onUpdate: (self) => {
-            scrollDir = self.direction;
-            boost = Math.min(Math.abs(self.getVelocity()) / 250, 10);
-          },
-          onRefresh: () => rows.forEach((r) => (r.half = r.track.scrollWidth / 2)),
-        });
-
-        const tick = (_t: number, dt: number) => {
-          if (!active) return;
-          boost *= 0.93;
-          const step = (0.045 + boost * 0.06) * Math.min(dt, 64); // px per ms
-          rows.forEach((r) => {
-            if (r.paused) return;
-            if (r.half <= 0) r.half = r.track.scrollWidth / 2;
-            if (r.half <= 0) return;
-            r.x -= step * r.dir * scrollDir;
-            r.x = gsap.utils.wrap(-r.half, 0, r.x);
-            r.track.style.transform = `translate3d(${r.x}px,0,0)`;
-          });
-        };
-        gsap.ticker.add(tick);
-        return () => {
-          gsap.ticker.remove(tick);
-          io.disconnect();
-          st.kill();
-          ac.abort();
-          rows.forEach((r) => (r.track.style.transform = ""));
-        };
-      });
-    },
-    { scope: root },
-  );
-
   return (
     <section
       ref={root}
       aria-label={t("marquee.label")}
       className="relative z-30 flex flex-col gap-4 border-y border-line bg-white py-7 md:gap-5 md:py-10"
     >
-      <Row items={rowA} dir={1} onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
-      <Row items={rowB} dir={-1} onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
+      <Row items={rowA} onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
+      <Row items={rowB} reverse onHoverStart={handleHoverStart} onHoverEnd={handleHoverEnd} />
 
       {/* Enlarged Circular Product Image Pop-out in place on Hover */}
       {hovered && (
