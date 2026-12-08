@@ -13,10 +13,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const BENEFITS = [
   {
-    title: "44 Signature Products",
+    title: "Wide Ice Cream Range",
     description:
-      "A complete assortment spanning cones, chocolate nut bars, cups, biscuit sandwiches, and family tubs suited for shops, cafes, and supermarkets.",
-    icon: "📈",
+      "Explore cones, bars, cups, biscuit sandwiches, and family tubs tailored for shops, cafes, and supermarkets.",
+    icon: "🍨",
   },
   {
     title: "Refrigerated Delivery",
