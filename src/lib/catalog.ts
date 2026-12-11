@@ -71,7 +71,7 @@ export const products: Product[] = [
   { slug: "pango", name: "Pango", category: "sticks", image: p("pango"), isNew: true, moods: ["fruity"],
     description: "Refreshing mixed berry ice cream bar." },
   { slug: "frutonia", name: "Frutonia", category: "sticks", image: p("frutonia"), isNew: true, moods: ["fruity", "creamy"],
-    description: "Fruity tropical ice cream bar made with real milk and cream." },
+    description: "Fruity tropical ice cream bar with a smooth, creamy texture." },
   { slug: "tapo", name: "Tapo", category: "sticks", image: p("tapo"), isNew: true, moods: ["fruity"] },
 
   // ---------- Cups (7) ----------

@@ -17,7 +17,7 @@ const MILESTONES = [
     year: "1996",
     title: "The First Scoop in Tashkent",
     description:
-      "Dairy Classic was founded with a single artisanal ice cream machine and a simple dream: to bring rich, natural ice cream made with real milk to local families.",
+      "Dairy Classic was founded with a single artisanal ice cream machine and a simple dream: to bring rich, creamy ice cream to local families.",
   },
   {
     year: "2005",
@@ -47,9 +47,9 @@ const MILESTONES = [
 
 const PILLARS = [
   {
-    title: "Fresh Dairy Milk",
+    title: "Quality Dairy Ingredients",
     description:
-      "Our ice cream begins with fresh dairy milk and creamy ingredients carefully selected for a smooth, rich texture in every scoop.",
+      "Our ice cream begins with carefully selected dairy ingredients and creamy blends crafted for a smooth, rich texture in every scoop.",
     icon: "🥛",
   },
   {
@@ -113,7 +113,7 @@ export default async function OurStoryPage() {
                 Made in Tashkent
               </span>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] mt-3">
-                Crafted with Fresh Dairy Milk Since 1996
+                Crafted with Care in Tashkent Since 1996
               </h2>
             </div>
           </div>

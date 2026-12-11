@@ -45,7 +45,7 @@
       "Favourite",
       "Ice Cream"
     ],
-    "sub": "Delicious, creamy ice cream made with fresh milk and natural ingredients for over 30 years.",
+    "sub": "Delicious, creamy ice cream crafted with quality ingredients for over 30 years.",
     "ctaPrimary": "See Our Ice Creams",
     "ctaSecondary": "Wholesale & Business",
     "scroll": "Scroll down",
@@ -75,7 +75,7 @@
       {
         "id": "pistachio-moments",
         "title": "Made for your sweetest moments.",
-        "subtitle": "Real milk. Rich flavour. Simple joy.",
+        "subtitle": "Rich flavour. Smooth texture. Simple joy.",
         "cta": "Discover the Collection",
         "productLabel": "Pistachio · Family Tub & Bar"
       }
@@ -88,7 +88,7 @@
     "samarkand": "Samarkand"
   },
   "footer": {
-    "tagline": "Making delicious, high-quality ice cream with fresh milk in Tashkent since 1996.",
+    "tagline": "Making delicious, high-quality ice cream in Tashkent since 1996.",
     "collection": "Our Products",
     "company": "Company",
     "contact": "Contact & Working Hours",
@@ -104,10 +104,10 @@
     "years": "years",
     "title": "30 Years of Dairy Classic",
     "kicker": "About Dairy Classic",
-    "body": "Since 1996, we have been making fresh, tasty ice cream for everyone. We use fresh dairy milk, rich chocolate, and quality ingredients in every product. For 30 years, our goal has been simple: to bring joy and great taste to families across Uzbekistan.",
+    "body": "Since 1996, we have been making delicious, creamy ice cream for everyone using carefully selected dairy ingredients, rich chocolate, and quality toppings. For 30 years, our goal has been simple: to bring joy and great taste to families across Uzbekistan.",
     "link": "Read Our Story",
     "pillars": [
-      "Fresh Dairy Milk",
+      "Quality Dairy",
       "Natural Ingredients",
       "Clean & Modern Factory"
     ]
@@ -177,8 +177,8 @@
         "tag": "Behind the Scenes",
         "date": "November 2026",
         "readTime": "4 min read",
-        "title": "How We Make Ice Cream with Fresh Dairy Milk",
-        "excerpt": "A behind-the-scenes look inside our modern Tashkent plant, where fresh morning milk is churned into delicious, creamy ice cream."
+        "title": "Inside Our Modern Tashkent Ice Cream Plant",
+        "excerpt": "A behind-the-scenes look inside our modern Tashkent plant, where quality dairy ingredients are churned into delicious, creamy ice cream."
       },
       "chocolate-crunch-secret": {
         "tag": "Flavour Secrets",

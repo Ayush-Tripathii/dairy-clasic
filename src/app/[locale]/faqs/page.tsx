@@ -12,8 +12,8 @@ const FAQ_GROUPS = [
     category: "Ingredients & Quality",
     items: [
       {
-        q: "What kind of milk does Dairy Classic use in its ice cream?",
-        a: "We craft our ice cream with fresh liquid dairy milk and cream sourced from regional dairy suppliers in Uzbekistan.",
+        q: "What ingredients does Dairy Classic use in its ice cream?",
+        a: "We craft our ice cream with carefully selected dairy ingredients, cream, cocoa, fruit purees, and flavourings sourced for smooth, consistent quality.",
       },
       {
         q: "How are Dairy Classic ingredients selected?",
@@ -88,7 +88,7 @@ export default async function FaqsPage() {
             Frequently Asked Questions
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-            Everything you need to know about our fresh milk ice creams, storage tips, wholesale orders, and distribution in Uzbekistan.
+            Everything you need to know about our ice creams, storage tips, wholesale orders, and distribution in Uzbekistan.
           </p>
         </div>
 

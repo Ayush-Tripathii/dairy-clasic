@@ -14,18 +14,18 @@ export async function generateMetadata(): Promise<Metadata> {
 const ARTICLES = [
   {
     slug: "fresh-milk-process",
-    title: "How We Make Ice Cream with Fresh Dairy Milk",
+    title: "Inside Our Modern Tashkent Ice Cream Plant",
     tag: "Behind the Scenes",
     date: "November 2026",
     readTime: "4 min read",
     author: "Dairy Classic Master Churner",
     image: "/images/story/factory.webp",
     excerpt:
-      "A behind-the-scenes look inside our modern Tashkent plant, where fresh morning milk is churned into delicious, creamy ice cream.",
+      "A behind-the-scenes look inside our modern Tashkent plant, where quality dairy ingredients are churned into delicious, creamy ice cream.",
     content: [
-      "Every morning, refrigerated milk tankers arrive at our Tashkent processing center from regional dairy farms. Before entering our churn, each batch undergoes careful lab checks for freshness and quality.",
-      "Dairy Classic pasteurizes fresh liquid milk and blends it with rich cream to preserve natural dairy flavour and give our ice creams their signature velvety mouthfeel.",
-      "The milk is slowly blended with cream, fruit purees, and sugar before passing through our continuous freezers at precisely -5°C, ensuring smooth, fine ice crystals.",
+      "At our Tashkent production facility, every ingredient batch undergoes careful quality, consistency, and food safety checks before entering our mixing line.",
+      "Dairy Classic blends quality dairy ingredients and cream to create our signature smooth, velvety mouthfeel across every flavour.",
+      "The mix is gently blended with fruit purees, cocoa, and sugar before passing through our continuous freezers at precisely -5°C, ensuring smooth, fine ice crystals.",
     ],
   },
   {
