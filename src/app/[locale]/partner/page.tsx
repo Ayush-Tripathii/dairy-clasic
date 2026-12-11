@@ -21,7 +21,7 @@ const BENEFITS = [
   {
     title: "Refrigerated Delivery",
     description:
-      "Our cold-chain logistics network serves Tashkent, Samarkand, and surrounding regions with temperature-controlled transport.",
+      "Our cold-chain logistics network serves Tashkent, Samarkand, and surrounding regions with refrigerated transport.",
     icon: "🚛",
   },
   {
@@ -128,7 +128,7 @@ export default async function PartnerPage() {
               Refrigerated Cold Delivery Across Uzbekistan
             </h2>
             <p className="mt-2 text-sm text-muted leading-relaxed">
-              Our temperature-monitored fleet runs weekly delivery cycles to ensure retail freezers never face stockouts during peak summer and holiday seasons.
+              Our refrigerated delivery network serves retail partners across key regions throughout peak summer and holiday seasons.
             </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">

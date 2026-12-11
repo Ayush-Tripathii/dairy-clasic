@@ -25,7 +25,7 @@ const ARTICLES = [
     content: [
       "At our Tashkent production facility, every ingredient batch undergoes careful quality, consistency, and food safety checks before entering our mixing line.",
       "Dairy Classic blends quality dairy ingredients and cream to create our signature smooth, velvety mouthfeel across every flavour.",
-      "The mix is gently blended with fruit purees, cocoa, and sugar before passing through our continuous freezers at precisely -5°C, ensuring smooth, fine ice crystals.",
+      "The mix is gently blended with fruit purees, cocoa, and sugar before passing through our continuous freezers to create smooth, fine ice crystals.",
     ],
   },
   {

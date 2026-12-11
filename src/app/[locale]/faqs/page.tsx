@@ -21,20 +21,16 @@ const FAQ_GROUPS = [
       },
       {
         q: "Where is Dairy Classic ice cream made?",
-        a: "All 44 of our ice cream flavours are made at our modern, temperature-monitored facility in Tashkent, Uzbekistan, operating since 1996.",
+        a: "All 44 of our ice cream flavours are made at our modern facility in Tashkent, Uzbekistan, operating since 1996.",
       },
     ],
   },
   {
-    category: "Storage & Shelf Life",
+    category: "Storage & Care",
     items: [
       {
-        q: "What is the recommended storage temperature?",
-        a: "For optimal taste, creamy texture, and crisp cone crunch, our ice cream should be stored at -18°C (0°F) or colder. Avoid keeping ice cream in refrigerator doors where temperature fluctuates.",
-      },
-      {
-        q: "What is the shelf life of Dairy Classic products?",
-        a: "Our individually wrapped cones, bars, sandwiches, and family tubs maintain peak freshness for 12 months when continuously kept at -18°C.",
+        q: "How should Dairy Classic products be stored?",
+        a: "Our individually wrapped cones, bars, sandwiches, and family tubs should be kept properly frozen and enjoyed before the best-before date printed on the package.",
       },
       {
         q: "Why are Dairy Classic waffle cones so crispy?",

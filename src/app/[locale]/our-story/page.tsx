@@ -35,7 +35,7 @@ const MILESTONES = [
     year: "2020",
     title: "Nationwide Cold Fleet",
     description:
-      "Expanded our refrigerated delivery network across Uzbekistan, supporting temperature-controlled transport from Tashkent to Samarkand, Bukhara, and beyond.",
+      "Expanded our refrigerated delivery network across Uzbekistan, supporting cold-chain transport from Tashkent to Samarkand, Bukhara, and beyond.",
   },
   {
     year: "2026",
@@ -61,7 +61,7 @@ const PILLARS = [
   {
     title: "Modern Tashkent Facility",
     description:
-      "Every batch is crafted with strict hygiene and temperature-controlled production at our modern facility in Tashkent.",
+      "Every batch is crafted with strict hygiene and quality checks at our modern facility in Tashkent.",
     icon: "🏆",
   },
 ];
