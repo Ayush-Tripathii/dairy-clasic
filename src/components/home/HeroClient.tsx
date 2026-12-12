@@ -31,48 +31,92 @@ type SlideVisual = {
 
 const SLIDE_VISUALS: SlideVisual[] = [
   {
-    id: "choco-vega",
-    image: "/images/hero/hero-slide-choco.webp",
-    mobileImage: "/images/hero/hero-mobile-choco.webp",
+    id: "choco-dreams",
+    image: "/images/hero/hero-slide-choco-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-choco-v2.webp",
     bg: "#251009",
     mobileBg: "#251009",
-    mobileTitle: ["Pure", "Pleasure"],
+    mobileTitle: ["Chocolate", "Dreams"],
+    theme: "dark",
+    href: "/collection/tubs",
+    ctaStyle: "outline-light",
+  },
+  {
+    id: "french-vanilla",
+    image: "/images/hero/hero-slide-vanilla-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-vanilla-v2.webp",
+    bg: "#F3ECE1",
+    mobileBg: "#F3ECE1",
+    mobileTitle: ["French", "Vanilla"],
+    theme: "light",
+    href: "/collection/tubs",
+    ctaStyle: "solid-dark",
+  },
+  {
+    id: "swirls-raspberry",
+    image: "/images/hero/hero-slide-berry-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-berry-v2.webp",
+    bg: "#5B071C",
+    mobileBg: "#5B071C",
+    mobileTitle: ["Swirls", "Raspberry"],
+    theme: "dark",
+    href: "/collection/tubs",
+    ctaStyle: "solid-light",
+  },
+  {
+    id: "olino-biscuit",
+    image: "/images/hero/hero-slide-olino-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-olino-v2.webp",
+    bg: "#3A1E12",
+    mobileBg: "#3A1E12",
+    mobileTitle: ["Olino", "Crunch"],
+    theme: "dark",
+    href: "/collection/biscuit",
+    ctaStyle: "solid-light",
+  },
+  {
+    id: "bera-vega",
+    image: "/images/hero/hero-slide-bera-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-bera-v2.webp",
+    bg: "#361C0E",
+    mobileBg: "#361C0E",
+    mobileTitle: ["Bera", "Vega"],
     theme: "dark",
     href: "/collection/sticks",
     ctaStyle: "outline-light",
   },
   {
-    id: "classic-trio",
-    image: "/images/hero/hero-slide-vanilla.webp",
-    mobileImage: "/images/hero/hero-mobile-vanilla.webp",
-    bg: "#F3ECE1",
-    mobileBg: "#F3ECE1",
-    mobileTitle: ["Simply", "Classic"],
+    id: "super-bricket",
+    image: "/images/hero/hero-slide-bricket-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-bricket-v2.webp",
+    bg: "#EFE8DA",
+    mobileBg: "#EFE8DA",
+    mobileTitle: ["Super", "Bricket"],
     theme: "light",
-    href: "/collection",
+    href: "/collection/biscuit",
     ctaStyle: "solid-dark",
   },
   {
-    id: "berry-range",
-    image: "/images/hero/hero-slide-berry.webp",
-    mobileImage: "/images/hero/hero-mobile-berry.webp",
-    bg: "#5B071C",
-    mobileBg: "#7D293B",
-    mobileTitle: ["Berry", "Bliss"],
+    id: "choco-boom",
+    image: "/images/hero/hero-slide-chocoboom-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-chocoboom-v2.webp",
+    bg: "#46230D",
+    mobileBg: "#46230D",
+    mobileTitle: ["Choco", "Boom"],
     theme: "dark",
-    href: "/collection/cups",
+    href: "/collection/cones",
     ctaStyle: "solid-light",
   },
   {
-    id: "pistachio-moments",
-    image: "/images/hero/hero-slide-pistachio.webp",
-    mobileImage: "/images/hero/hero-mobile-pistachio.webp",
-    bg: "#5B6B44",
-    mobileBg: "#69794E",
-    mobileTitle: ["Fresh", "Pistachio"],
-    theme: "dark",
-    href: "/collection/tubs",
-    ctaStyle: "solid-light",
+    id: "super-twist",
+    image: "/images/hero/hero-slide-supertwist-v2.webp",
+    mobileImage: "/images/hero/hero-mobile-supertwist-v2.webp",
+    bg: "#E7B2C2",
+    mobileBg: "#E7B2C2",
+    mobileTitle: ["Super", "Twist"],
+    theme: "light",
+    href: "/collection/cones",
+    ctaStyle: "solid-dark",
   },
 ];
 
@@ -216,9 +260,8 @@ export function HeroClient({ slides, copy }: Props) {
           return (
             <div
               key={slide.id}
-              className={`absolute inset-0 will-change-[opacity,transform] transition-[opacity,transform] duration-1000 ease-soft ${
-                isCurrent ? "opacity-100 scale-100 z-10" : "opacity-0 scale-[1.03] z-0"
-              }`}
+              className={`absolute inset-0 will-change-[opacity,transform] transition-[opacity,transform] duration-1000 ease-soft ${isCurrent ? "opacity-100 scale-100 z-10" : "opacity-0 scale-[1.03] z-0"
+                }`}
             >
               <Image
                 src={slide.image}
@@ -240,9 +283,8 @@ export function HeroClient({ slides, copy }: Props) {
           return (
             <div
               key={slide.id}
-              className={`absolute inset-0 will-change-[opacity,transform] transition-[opacity,transform] duration-1000 ease-soft ${
-                isCurrent ? "opacity-100 scale-100 z-10" : "opacity-0 scale-[1.03] z-0"
-              }`}
+              className={`absolute inset-0 will-change-[opacity,transform] transition-[opacity,transform] duration-1000 ease-soft ${isCurrent ? "opacity-100 scale-100 z-10" : "opacity-0 scale-[1.03] z-0"
+                }`}
             >
               <Image
                 src={slide.mobileImage}
@@ -282,11 +324,10 @@ export function HeroClient({ slides, copy }: Props) {
             {/* Mobile-only 2-line balanced heading */}
             <h1
               data-slide-copy
-              className={`lg:hidden font-display text-[clamp(2.55rem,11.5vw,3.35rem)] font-bold leading-[0.96] tracking-[-0.03em] transition-colors duration-500 ${
-                isDark
-                  ? "!text-[#FFFBF5] drop-shadow-[0_2px_14px_rgba(0,0,0,0.22)]"
-                  : "!text-[#3B1812]"
-              }`}
+              className={`lg:hidden font-display text-[clamp(2.55rem,11.5vw,3.35rem)] font-bold leading-[0.96] tracking-[-0.03em] transition-colors duration-500 ${isDark
+                ? "!text-[#FFFBF5] drop-shadow-[0_2px_14px_rgba(0,0,0,0.22)]"
+                : "!text-[#3B1812]"
+                }`}
             >
               <span className="block">{visual.mobileTitle[0]}</span>
               <span className="block">{visual.mobileTitle[1]}</span>
@@ -296,22 +337,20 @@ export function HeroClient({ slides, copy }: Props) {
             <h1
               id="hero-title"
               data-slide-copy
-              className={`hidden lg:block font-display text-[clamp(2.15rem,4.5vw,4rem)] font-extrabold uppercase leading-[0.96] tracking-[-0.035em] transition-colors duration-500 ${
-                isDark
-                  ? "!text-[#FFFBF5] drop-shadow-[0_2px_18px_rgba(0,0,0,0.3)]"
-                  : "!text-[#682F26]"
-              }`}
+              className={`hidden lg:block font-display text-[clamp(2.15rem,4.5vw,4rem)] font-extrabold uppercase leading-[0.96] tracking-[-0.035em] transition-colors duration-500 ${isDark
+                ? "!text-[#FFFBF5] drop-shadow-[0_2px_18px_rgba(0,0,0,0.3)]"
+                : "!text-[#682F26]"
+                }`}
             >
               {slideCopy.title}
             </h1>
 
             <p
               data-slide-copy
-              className={`hidden lg:block mt-5 max-w-[28rem] font-body text-lg leading-relaxed transition-colors duration-500 ${
-                isDark
-                  ? "text-[#FFFBF5]/92 drop-shadow-[0_1px_10px_rgba(0,0,0,0.22)]"
-                  : "text-[#682F26]/85"
-              }`}
+              className={`hidden lg:block mt-5 max-w-[28rem] font-body text-lg leading-relaxed transition-colors duration-500 ${isDark
+                ? "text-[#FFFBF5]/92 drop-shadow-[0_1px_10px_rgba(0,0,0,0.22)]"
+                : "text-[#682F26]/85"
+                }`}
             >
               {slideCopy.subtitle}
             </p>
@@ -320,11 +359,10 @@ export function HeroClient({ slides, copy }: Props) {
             <div data-slide-copy className="mt-4 lg:hidden">
               <TransitionLink
                 href={visual.href}
-                className={`inline-flex min-h-[42px] items-center gap-2.5 rounded-full border px-5 py-2.5 font-display text-xs font-semibold tracking-tight backdrop-blur-xs transition-all duration-300 active:scale-[0.98] ${
-                  isDark
-                    ? "border-[#FFFBF5]/65 bg-black/15 text-[#FFFBF5] hover:bg-[#FFFBF5] hover:text-[#251009]"
-                    : "border-[#3B1812]/55 bg-white/25 text-[#3B1812] hover:bg-[#3B1812] hover:text-[#FAF0E6]"
-                }`}
+                className={`inline-flex min-h-[42px] items-center gap-2.5 rounded-full border px-5 py-2.5 font-display text-xs font-semibold tracking-tight backdrop-blur-xs transition-all duration-300 active:scale-[0.98] ${isDark
+                  ? "border-[#FFFBF5]/65 bg-black/15 text-[#FFFBF5] hover:bg-[#FFFBF5] hover:text-[#251009]"
+                  : "border-[#3B1812]/55 bg-white/25 text-[#3B1812] hover:bg-[#3B1812] hover:text-[#FAF0E6]"
+                  }`}
               >
                 <span>Explore Products</span>
                 <svg width="14" height="14" viewBox="0 0 18 18" fill="none" aria-hidden>
@@ -376,9 +414,8 @@ export function HeroClient({ slides, copy }: Props) {
         {/* Slide Number + Active Product Label (Desktop only) */}
         <div className="hidden lg:flex items-center gap-4">
           <div
-            className={`tabular flex items-baseline gap-1.5 font-display text-xs sm:text-sm font-semibold transition-colors duration-500 ${
-              isDark ? "text-[#FFFBF5]/90" : "text-[#4A251D]"
-            }`}
+            className={`tabular flex items-baseline gap-1.5 font-display text-xs sm:text-sm font-semibold transition-colors duration-500 ${isDark ? "text-[#FFFBF5]/90" : "text-[#4A251D]"
+              }`}
           >
             <span>{copy.no}</span>
             <Odometer
@@ -390,15 +427,13 @@ export function HeroClient({ slides, copy }: Props) {
             <span>/ {pad2(count)}</span>
           </div>
           <span
-            className={`hidden sm:inline-block h-4 w-px ${
-              isDark ? "bg-[#FFFBF5]/35" : "bg-[#3B1812]/25"
-            }`}
+            className={`hidden sm:inline-block h-4 w-px ${isDark ? "bg-[#FFFBF5]/35" : "bg-[#3B1812]/25"
+              }`}
             aria-hidden
           />
           <p
-            className={`hidden sm:block font-display text-base md:text-lg font-bold tracking-tight transition-colors duration-500 ${
-              isDark ? "text-[#FFFBF5]" : "text-[#3B1812]"
-            }`}
+            className={`hidden sm:block font-display text-base md:text-lg font-bold tracking-tight transition-colors duration-500 ${isDark ? "text-[#FFFBF5]" : "text-[#3B1812]"
+              }`}
           >
             {slideCopy.productLabel}
           </p>
@@ -411,11 +446,10 @@ export function HeroClient({ slides, copy }: Props) {
             type="button"
             onClick={prevSlide}
             aria-label="Previous slide"
-            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
-              isDark
-                ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
-                : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"
-            }`}
+            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${isDark
+              ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
+              : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"
+              }`}
           >
             <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M7.5 9L4.5 6L7.5 3" />
@@ -436,15 +470,14 @@ export function HeroClient({ slides, copy }: Props) {
                   className="cursor-pointer grid min-h-[40px] min-w-[24px] lg:min-h-0 lg:min-w-0 place-items-center py-2 lg:py-1"
                 >
                   <span
-                    className={`block h-2 rounded-full transition-all duration-300 ${
-                      active
-                        ? isDark
-                          ? "w-2 lg:w-7 bg-[#FAF0E6]"
-                          : "w-2 lg:w-7 bg-[#3B1812]"
-                        : isDark
-                          ? "w-2 bg-[#FAF0E6]/40 hover:bg-[#FAF0E6]/65"
-                          : "w-2 bg-[#3B1812]/30 hover:bg-[#3B1812]/55"
-                    }`}
+                    className={`block h-2 rounded-full transition-all duration-300 ${active
+                      ? isDark
+                        ? "w-2 lg:w-7 bg-[#FAF0E6]"
+                        : "w-2 lg:w-7 bg-[#3B1812]"
+                      : isDark
+                        ? "w-2 bg-[#FAF0E6]/40 hover:bg-[#FAF0E6]/65"
+                        : "w-2 bg-[#3B1812]/30 hover:bg-[#3B1812]/55"
+                      }`}
                   />
                 </button>
               );
@@ -456,11 +489,10 @@ export function HeroClient({ slides, copy }: Props) {
             type="button"
             onClick={nextSlide}
             aria-label="Next slide"
-            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
-              isDark
-                ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
-                : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"
-            }`}
+            className={`lg:hidden touch-manipulation cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${isDark
+              ? "border-[#FAF0E6]/30 bg-black/25 text-[#FAF0E6] hover:bg-black/40"
+              : "border-[#3B1812]/25 bg-white/75 text-[#3B1812] hover:bg-white"
+              }`}
           >
             <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M4.5 3L7.5 6L4.5 9" />
@@ -472,11 +504,10 @@ export function HeroClient({ slides, copy }: Props) {
               type="button"
               onClick={prevSlide}
               aria-label="Previous slide"
-              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
-                isDark
-                  ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
-                  : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
-              }`}
+              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${isDark
+                ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
+                : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
+                }`}
             >
               <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M7.5 9L4.5 6L7.5 3" />
@@ -486,11 +517,10 @@ export function HeroClient({ slides, copy }: Props) {
               type="button"
               onClick={nextSlide}
               aria-label="Next slide"
-              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
-                isDark
-                  ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
-                  : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
-              }`}
+              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${isDark
+                ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
+                : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
+                }`}
             >
               <svg width="13" height="13" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M4.5 3L7.5 6L4.5 9" />
@@ -500,11 +530,10 @@ export function HeroClient({ slides, copy }: Props) {
               type="button"
               onClick={togglePause}
               aria-label={userPaused ? copy.play : copy.pause}
-              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${
-                isDark
-                  ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
-                  : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
-              }`}
+              className={`cursor-pointer grid size-9 place-items-center rounded-full border backdrop-blur-sm transition active:scale-95 ${isDark
+                ? "border-[#FAF0E6]/25 bg-black/20 text-[#FAF0E6] hover:bg-black/35"
+                : "border-[#3B1812]/20 bg-white/70 text-[#3B1812] hover:bg-white"
+                }`}
             >
               {userPaused ? (
                 <svg width="10" height="10" viewBox="0 0 12 12" aria-hidden fill="currentColor">

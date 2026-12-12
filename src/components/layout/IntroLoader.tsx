@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { gsap, useGSAP } from "@/lib/gsap";
-import { INTRO_KEY, useIntro } from "@/components/providers/IntroProvider";
+import { INTRO_KEY, restoreHtmlFlags, useIntro } from "@/components/providers/IntroProvider";
 import { useLenis } from "@/components/providers/SmoothScroll";
 import { Odometer } from "@/components/motion/Odometer";
 
@@ -21,7 +21,8 @@ export function IntroLoader() {
   // Lenis mounts after us; keep it paused while the loader is up.
   useEffect(() => {
     lenisRef.current = lenis;
-    if (!gone) lenis?.stop();
+    if (gone) lenis?.start();
+    else lenis?.stop();
   }, [lenis, gone]);
 
   // Safety timeout: guarantee the loader always dismisses even if GSAP is throttled (e.g. iOS Low Power Mode)
@@ -41,7 +42,9 @@ export function IntroLoader() {
   useGSAP(
     () => {
       const el = root.current;
-      if (!el || document.documentElement.classList.contains("intro-seen")) {
+      // Layout effect, so this runs before paint: no loader flash after a locale switch.
+      if (!el || restoreHtmlFlags()) {
+        finish();
         setGone(true);
         return;
       }

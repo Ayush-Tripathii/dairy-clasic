@@ -100,15 +100,11 @@ export const products: Product[] = [
   { slug: "olino", name: "Olino", category: "biscuit", image: p("olino"), moods: ["creamy", "chocolatey"],
     description: "Biscuit-flavoured ice cream sandwich coated in milk chocolate." },
 
-  // ---------- Tubs (14) ----------
+  // ---------- Tubs (12) ----------
   { slug: "pistachio", name: "Pistachio", category: "tubs", image: p("pistachio"), pack: "1 L", moods: ["nutty", "creamy"],
     description: "Creamy pistachio ice cream in a 1-litre tub for the whole family." },
   { slug: "french-vanilla", name: "French Vanilla", category: "tubs", image: p("french-vanilla"), pack: "1 L", moods: ["vanilla", "creamy"],
     description: "Classic French vanilla ice cream in a 1-litre tub." },
-  { slug: "ambroziya", name: "Ambroziya", category: "tubs", pack: "1 L", moods: ["fruity"],
-    description: "Fruity ice cream with sweet papaya pieces in a 1-litre tub." },
-  { slug: "choco-chips", name: "Choco Chips", category: "tubs", pack: "1 L", moods: ["vanilla", "chocolatey"],
-    description: "Vanilla ice cream filled with chocolate chips in a 1-litre tub." },
   { slug: "coffee-frenzy", name: "Coffee Frenzy", category: "tubs", image: p("coffee-frenzy"), pack: "1 L", moods: ["coffee", "creamy"],
     description: "Rich and creamy coffee ice cream in a 1-litre tub." },
   { slug: "super-vanilla", name: "Super Vanilla", category: "tubs", image: p("super-vanilla"), pack: "1 L", moods: ["vanilla", "creamy"],
@@ -136,7 +132,7 @@ export const products: Product[] = [
     description: "Rich multi-layer ice cream cake topped with chocolate and roasted peanuts." },
 ];
 
-export const TOTAL = products.length; // 44
+export const TOTAL = products.length; // 42
 
 export const productNumber = (slug: string) => products.findIndex((x) => x.slug === slug) + 1;
 export const getProduct = (slug: string) => products.find((x) => x.slug === slug);

@@ -2,10 +2,8 @@
 
 import { useRef } from "react";
 import { useTranslations } from "next-intl";
-import { gsap, useGSAP } from "@/lib/gsap";
-import { MQ } from "@/lib/motion";
 import { site } from "@/lib/site";
-import { UZ_CITIES, UZ_PATH, UZ_VIEWBOX } from "@/lib/uzbekistan-map";
+import { TOTAL } from "@/lib/catalog";
 import { CountUp } from "@/components/motion/CountUp";
 import { OutlineFillHeading } from "@/components/motion/OutlineFillHeading";
 import { Reveal } from "@/components/motion/Reveal";
@@ -13,37 +11,12 @@ import { SplitReveal } from "@/components/motion/SplitReveal";
 import { TextRollButton } from "@/components/ui/TextRollButton";
 import { WhatsAppGlyph } from "@/components/layout/WhatsAppFab";
 
-const { tashkent: T, samarkand: S } = UZ_CITIES;
-// Gentle arc between the two cities.
-const route = `M${T.x} ${T.y} Q${(T.x + S.x) / 2 + 20} ${Math.min(T.y, S.y) - 70} ${S.x} ${S.y}`;
-
-/** §9 — wholesale pitch with count-up stats, a self-drawing map of Uzbekistan, and the closing CTA. */
+/** §9 — wholesale pitch with count-up stats, a looping brand video, and the closing CTA. */
 export function PartnerContact() {
   const t = useTranslations("partner");
   const root = useRef<HTMLElement>(null);
   const titleLines = t.raw("titleLines") as string[];
   const ctaLines = t.raw("ctaLines") as string[];
-
-  useGSAP(
-    () => {
-      const q = gsap.utils.selector(root);
-      const mm = gsap.matchMedia();
-      mm.add(MQ.motion, () => {
-        gsap
-          .timeline({ scrollTrigger: { trigger: q("[data-map]")[0], start: "top 75%", once: true } })
-          .fromTo(q("[data-outline]"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 2.2, ease: "power2.inOut" })
-          .fromTo(q("[data-fill]"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 1 }, 1.4)
-          .fromTo(q("[data-mappin]"), { y: -60, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.9, stagger: 0.18, ease: "bounce.out" }, 1.6)
-          .fromTo(q("[data-route-mask]"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.2, ease: "power2.inOut" }, 2.2)
-          .fromTo(q("[data-city]"), { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.12 }, 2.1)
-          .add(() => root.current?.querySelectorAll("[data-pulse]").forEach((el) => el.classList.add("map-pulse")));
-      });
-      mm.add(MQ.reduced, () => {
-        gsap.set(q("[data-outline], [data-route-mask]"), { strokeDashoffset: 0 });
-      });
-    },
-    { scope: root },
-  );
 
   return (
     <section ref={root} aria-labelledby="partner-title" className="bg-white">
@@ -64,7 +37,7 @@ export function PartnerContact() {
               <div>
                 <dt className="sr-only">{t("statDaily")}</dt>
                 <dd className="font-display text-[clamp(1.05rem,2.3vw,2.2rem)] leading-none whitespace-nowrap font-extrabold text-primary">
-                  <CountUp to={44} />
+                  <CountUp to={TOTAL} />
                 </dd>
                 <dd aria-hidden className="mt-2 text-sm leading-snug text-muted">{t("statDaily")}</dd>
               </div>
@@ -89,58 +62,21 @@ export function PartnerContact() {
           </Reveal>
         </div>
 
-        {/* Map */}
-        <figure data-map className="relative">
-          <svg viewBox={UZ_VIEWBOX} role="img" aria-label={t("mapLabel")} className="h-auto w-full overflow-visible">
-            <defs>
-              <mask id="route-mask" maskUnits="userSpaceOnUse">
-                <path data-route-mask d={route} pathLength={1} strokeDasharray="1" strokeDashoffset="1" stroke="#fff" strokeWidth="10" fill="none" />
-              </mask>
-            </defs>
-            <path data-fill d={UZ_PATH} fill="var(--color-surface)" />
-            <path
-              data-outline
-              d={UZ_PATH}
-              pathLength={1}
-              strokeDasharray="1"
-              strokeDashoffset="1"
-              fill="none"
-              stroke="var(--color-primary)"
-              strokeWidth="2"
-              strokeLinejoin="round"
-              vectorEffect="non-scaling-stroke"
+        {/* Video */}
+        <figure className="flex justify-center">
+          <div className="relative aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-[2rem] bg-surface shadow-[0_30px_60px_-20px_rgba(59,24,18,0.35)] ring-1 ring-line md:max-w-[380px]">
+            <video
+              src="/videos/partner-reel.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-hidden
+              disablePictureInPicture
+              className="absolute inset-0 h-full w-full object-cover"
             />
-            <path d={route} mask="url(#route-mask)" fill="none" stroke="var(--color-accent-ink)" strokeWidth="3" strokeDasharray="2 12" strokeLinecap="round" />
-            {[
-              { c: T, label: t("tashkent"), dx: 18, anchor: "start" as const },
-              { c: S, label: t("samarkand"), dx: -18, anchor: "end" as const },
-            ].map(({ c, label, dx, anchor }) => (
-              <g key={label}>
-                <circle data-pulse cx={c.x} cy={c.y} r="10" fill="var(--color-accent)" opacity="0" />
-                <g data-mappin>
-                  <path
-                    d={`M${c.x} ${c.y} c-4 -10 -16 -16 -16 -30 a16 16 0 1 1 32 0 c0 14 -12 20 -16 30Z`}
-                    fill="var(--color-accent-ink)"
-                    stroke="#fff"
-                    strokeWidth="2.5"
-                  />
-                  <circle cx={c.x} cy={c.y - 30} r="6" fill="#fff" />
-                </g>
-                <text
-                  data-city
-                  x={c.x + dx}
-                  y={c.y + 34}
-                  textAnchor={anchor}
-                  className="font-display"
-                  fontSize="26"
-                  fontWeight="700"
-                  fill="var(--color-primary)"
-                >
-                  {label}
-                </text>
-              </g>
-            ))}
-          </svg>
+          </div>
         </figure>
       </div>
 

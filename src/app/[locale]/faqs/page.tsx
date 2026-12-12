@@ -2,63 +2,19 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
-export const metadata: Metadata = {
-  title: "Frequently Asked Questions",
-  description: "Common questions about Dairy Classic ice creams, ingredients, wholesale supply, and cold delivery in Uzbekistan.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("faqPage");
+  return {
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+  };
+}
 
-const FAQ_GROUPS = [
-  {
-    category: "Ingredients & Quality",
-    items: [
-      {
-        q: "What ingredients does Dairy Classic use in its ice cream?",
-        a: "We craft our ice cream with carefully selected dairy ingredients, cream, cocoa, fruit purees, and flavourings sourced for smooth, consistent quality.",
-      },
-      {
-        q: "How are Dairy Classic ingredients selected?",
-        a: "Our ingredients and production processes are selected with care for food safety and quality, using rich cocoa coatings and alcohol-free vanilla flavouring.",
-      },
-      {
-        q: "Where is Dairy Classic ice cream made?",
-        a: "All 44 of our ice cream flavours are made at our modern facility in Tashkent, Uzbekistan, operating since 1996.",
-      },
-    ],
-  },
-  {
-    category: "Storage & Care",
-    items: [
-      {
-        q: "How should Dairy Classic products be stored?",
-        a: "Our individually wrapped cones, bars, sandwiches, and family tubs should be kept properly frozen and enjoyed before the best-before date printed on the package.",
-      },
-      {
-        q: "Why are Dairy Classic waffle cones so crispy?",
-        a: "We bake our waffle cones fresh in-house and spray the inside with a delicate micro-layer of pure chocolate before filling. This moisture barrier keeps the waffle crisp until the very last bite.",
-      },
-    ],
-  },
-  {
-    category: "Wholesale & Business Supply",
-    items: [
-      {
-        q: "How can my grocery store or supermarket sell Dairy Classic?",
-        a: "Contact our wholesale team via phone or WhatsApp. We provide competitive trade pricing, scheduled refrigerated delivery, and can install branded display freezers for qualified retailers.",
-      },
-      {
-        q: "What is the minimum wholesale order quantity?",
-        a: "Minimum order sizes depend on your location. Within Tashkent City, minimum orders start from just 3 cartons. For Samarkand and regional shipments, our sales team will recommend a starter bundle.",
-      },
-      {
-        q: "Do you supply cafes, restaurants, and catering events?",
-        a: "Yes. We offer 1-litre family tubs (Premium Chocolate, Pistachio, French Vanilla, Mango) and multi-layer Cassatta cakes that are ideal for dessert menus and celebrations.",
-      },
-    ],
-  },
-];
+type FaqGroup = { category: string; items: { q: string; a: string }[] };
 
 export default async function FaqsPage() {
   const t = await getTranslations();
+  const groups = t.raw("faqPage.groups") as FaqGroup[];
 
   return (
     <div className="bg-surface min-h-screen pt-28 pb-24 md:pt-36 md:pb-32">
@@ -66,7 +22,7 @@ export default async function FaqsPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-xs font-semibold text-muted">
           <TransitionLink href="/" className="hover:text-primary transition-colors">
-            Home
+            {t("common.home")}
           </TransitionLink>
           <span>/</span>
           <span className="text-primary">{t("nav.faqs")}</span>
@@ -77,20 +33,20 @@ export default async function FaqsPage() {
           <div className="inline-flex items-center gap-2">
             <span className="size-2 rounded-full bg-accent animate-pulse" />
             <p className="eyebrow tracking-[0.14em] text-accent-ink font-bold">
-              {t("nav.faqs")} · HELPFUL INFORMATION
+              {t("nav.faqs")} · {t("faqPage.eyebrowSuffix")}
             </p>
           </div>
           <h1 className="display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-primary mt-3">
-            Frequently Asked Questions
+            {t("faqPage.title")}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-            Everything you need to know about our ice creams, storage tips, wholesale orders, and distribution in Uzbekistan.
+            {t("faqPage.body")}
           </p>
         </div>
 
         {/* FAQ Groups */}
         <div className="space-y-12">
-          {FAQ_GROUPS.map((group, gIdx) => (
+          {groups.map((group, gIdx) => (
             <div key={gIdx} className="space-y-6">
               <h2 className="font-display text-xl sm:text-2xl font-bold text-primary border-b border-line pb-3">
                 {group.category}
@@ -121,22 +77,20 @@ export default async function FaqsPage() {
 
         {/* Still have questions card */}
         <div className="mt-16 rounded-3xl border border-line/60 bg-white p-8 text-center shadow-xs">
-          <h3 className="font-display text-xl font-bold text-primary">Still have questions?</h3>
-          <p className="mt-2 text-sm text-muted">
-            Our team in Tashkent is ready to assist you Monday to Saturday from 9:00 AM to 8:00 PM.
-          </p>
+          <h3 className="font-display text-xl font-bold text-primary">{t("faqPage.stillTitle")}</h3>
+          <p className="mt-2 text-sm text-muted">{t("faqPage.stillBody")}</p>
           <div className="mt-6 flex flex-wrap justify-center gap-4">
             <TransitionLink
               href="/contact"
               className="rounded-full bg-primary px-6 py-2.5 font-display text-xs font-bold text-white transition hover:bg-primary/90"
             >
-              Contact Us
+              {t("faqPage.contactUs")}
             </TransitionLink>
             <TransitionLink
               href="/partner"
               className="rounded-full border border-line px-6 py-2.5 font-display text-xs font-bold text-primary transition hover:bg-surface-2"
             >
-              Wholesale Inquiries
+              {t("faqPage.wholesale")}
             </TransitionLink>
           </div>
         </div>

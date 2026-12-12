@@ -16,11 +16,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category } = await params;
   const cat = categories.find((c) => c.slug === category);
-  if (!cat) return { title: "Collection" };
+  const t = await getTranslations();
+  if (!cat) return { title: t("common.collection") };
 
+  const name = t(`categories.${cat.slug}`);
   return {
-    title: `${cat.name} Collection`,
-    description: `Discover all ${cat.name} ice cream flavours by Dairy Classic in Tashkent.`,
+    title: t("collectionPage.categoryMetaTitle", { category: name }),
+    description: t("collectionPage.categoryMetaDescription", { category: name }),
   };
 }
 
@@ -31,6 +33,7 @@ export default async function CategoryPage({ params }: Props) {
 
   const t = await getTranslations();
   const items = byCategory(cat.slug as CategorySlug);
+  const name = t(`categories.${cat.slug}`);
 
   return (
     <div className="bg-surface min-h-screen pt-28 pb-24 md:pt-36 md:pb-32">
@@ -38,14 +41,14 @@ export default async function CategoryPage({ params }: Props) {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-xs font-semibold text-muted">
           <TransitionLink href="/" className="hover:text-primary transition-colors">
-            Home
+            {t("common.home")}
           </TransitionLink>
           <span>/</span>
           <TransitionLink href="/collection" className="hover:text-primary transition-colors">
-            Collection
+            {t("common.collection")}
           </TransitionLink>
           <span>/</span>
-          <span className="text-primary">{cat.name}</span>
+          <span className="text-primary">{name}</span>
         </nav>
 
         {/* Header Section */}
@@ -53,11 +56,11 @@ export default async function CategoryPage({ params }: Props) {
           <div className="inline-flex items-center gap-2">
             <span className="size-2 rounded-full bg-accent animate-pulse" />
             <p className="eyebrow tracking-[0.14em] text-accent-ink font-bold">
-              {t(`categories.${cat.slug}`)} · {items.length} Flavours
+              {name} · {t("collectionPage.flavoursCount", { count: items.length })}
             </p>
           </div>
           <h1 className="display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-primary mt-3">
-            {cat.name}
+            {name}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
             {t(`collection.taglines.${cat.slug}`)}
@@ -65,20 +68,7 @@ export default async function CategoryPage({ params }: Props) {
         </div>
 
         {/* Filterable Catalog pre-selected to this category */}
-        <CollectionClient
-          initialCategory={cat.slug}
-          translations={{
-            title: cat.name,
-            eyebrow: t("collection.eyebrow"),
-            searchPlaceholder: `Search in ${cat.name}...`,
-            allCategories: "All Categories",
-            filterByMood: "Flavour Mood",
-            allMoods: "All Moods",
-            itemsCount: `${cat.name.toLowerCase()} flavours`,
-            viewProduct: "View Details",
-            noResults: `No ${cat.name.toLowerCase()} match your search.`,
-          }}
-        />
+        <CollectionClient initialCategory={cat.slug as CategorySlug} />
       </div>
     </div>
   );

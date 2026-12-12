@@ -28,6 +28,14 @@ export function TransitionProvider({ children }: { children: ReactNode }) {
     lenis?.scrollTo(0, { immediate: true, force: true });
     window.scrollTo(0, 0);
     ScrollTrigger.refresh();
+    // Links like /blog#post land on their target instead of the page top.
+    const hash = decodeURIComponent(window.location.hash.slice(1));
+    const target = hash ? document.getElementById(hash) : null;
+    if (target) {
+      const offset = -(parseFloat(getComputedStyle(target).scrollMarginTop) || 0);
+      if (lenis) lenis.scrollTo(target, { immediate: true, force: true, offset });
+      else target.scrollIntoView();
+    }
     gsap.to(curtain.current, {
       clipPath: "inset(0% 0% 100% 0%)",
       duration: 0.3,

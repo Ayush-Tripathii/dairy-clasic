@@ -2,49 +2,54 @@
 
 import Image from "next/image";
 import { useState, useMemo } from "react";
+import { useTranslations } from "next-intl";
 import { categories, products, type CategorySlug, type Mood, productHref } from "@/lib/catalog";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 
 type Props = {
+  /** Pre-selects a category (category pages) and scopes the search placeholder to it. */
   initialCategory?: CategorySlug;
-  translations: {
-    title: string;
-    eyebrow: string;
-    searchPlaceholder: string;
-    allCategories: string;
-    filterByMood: string;
-    allMoods: string;
-    itemsCount: string;
-    viewProduct: string;
-    noResults: string;
-  };
 };
 
-const MOODS: { slug: Mood; label: string; icon: string }[] = [
-  { slug: "chocolatey", label: "Chocolatey", icon: "🍫" },
-  { slug: "fruity", label: "Fruity", icon: "🍓" },
-  { slug: "nutty", label: "Nutty", icon: "🥜" },
-  { slug: "coffee", label: "Coffee", icon: "☕" },
-  { slug: "creamy", label: "Creamy", icon: "🥛" },
-  { slug: "vanilla", label: "Vanilla", icon: "🍦" },
+const MOODS: { slug: Mood; icon: string }[] = [
+  { slug: "chocolatey", icon: "🍫" },
+  { slug: "fruity", icon: "🍓" },
+  { slug: "nutty", icon: "🥜" },
+  { slug: "coffee", icon: "☕" },
+  { slug: "creamy", icon: "🥛" },
+  { slug: "vanilla", icon: "🍦" },
 ];
 
-export function CollectionClient({ initialCategory, translations: t }: Props) {
+export function CollectionClient({ initialCategory }: Props) {
+  const t = useTranslations();
   const [selectedCategory, setSelectedCategory] = useState<CategorySlug | "all">(initialCategory ?? "all");
   const [selectedMood, setSelectedMood] = useState<Mood | "all">("all");
   const [searchQuery, setSearchQuery] = useState("");
 
+  // Localised description per product (some products have none).
+  const describe = (slug: string) =>
+    t.has(`productDescriptions.${slug}`) ? t(`productDescriptions.${slug}`) : "";
+
   const filtered = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
     return products.filter((p) => {
       const matchCat = selectedCategory === "all" || p.category === selectedCategory;
       const matchMood = selectedMood === "all" || p.moods.includes(selectedMood);
       const matchQuery =
-        !searchQuery.trim() ||
-        p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (p.description && p.description.toLowerCase().includes(searchQuery.toLowerCase()));
+        !q ||
+        p.name.toLowerCase().includes(q) ||
+        describe(p.slug).toLowerCase().includes(q) ||
+        (p.description?.toLowerCase().includes(q) ?? false);
       return matchCat && matchMood && matchQuery;
     });
-  }, [selectedCategory, selectedMood, searchQuery]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedCategory, selectedMood, searchQuery, t]);
+
+  const resetFilters = () => {
+    setSelectedCategory("all");
+    setSelectedMood("all");
+    setSearchQuery("");
+  };
 
   return (
     <div className="space-y-10">
@@ -61,7 +66,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                 : "bg-surface-2 text-primary hover:bg-surface-2/80 border border-line/60"
             }`}
           >
-            {t.allCategories} ({products.length})
+            {initialCategory ? t("collectionPage.allCategories") : t("collectionPage.allProducts")} ({products.length})
           </button>
           {categories.map((c) => {
             const count = products.filter((p) => p.category === c.slug).length;
@@ -77,7 +82,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                     : "bg-surface-2 text-primary hover:bg-surface-2/80 border border-line/60"
                 }`}
               >
-                {c.name} ({count})
+                {t(`categories.${c.slug}`)} ({count})
               </button>
             );
           })}
@@ -89,7 +94,12 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder={t.searchPlaceholder}
+            placeholder={
+              initialCategory
+                ? t("collectionPage.searchIn", { category: t(`categories.${initialCategory}`) })
+                : t("collectionPage.searchPlaceholder")
+            }
+            aria-label={t("collectionPage.searchPlaceholder")}
             className="w-full rounded-full border border-line bg-surface-2 px-4 py-2 pl-10 text-sm text-primary placeholder:text-muted focus:border-accent focus:bg-white focus:outline-none transition-colors"
           />
           <svg
@@ -98,6 +108,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
             viewBox="0 0 24 24"
             stroke="currentColor"
             strokeWidth="2"
+            aria-hidden
           >
             <circle cx="11" cy="11" r="8" />
             <path d="M21 21l-4.35-4.35" />
@@ -108,7 +119,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
       {/* Mood Flavor Tags */}
       <div className="flex flex-wrap items-center gap-2">
         <span className="font-display text-xs font-semibold tracking-wider uppercase text-muted mr-1">
-          {t.filterByMood}:
+          {t("collectionPage.filterByMood")}:
         </span>
         <button
           type="button"
@@ -119,7 +130,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
               : "bg-surface-2 text-primary hover:bg-line/60"
           }`}
         >
-          {t.allMoods}
+          {t("collectionPage.allMoods")}
         </button>
         {MOODS.map((m) => (
           <button
@@ -132,53 +143,54 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                 : "bg-surface-2 text-primary hover:bg-line/60"
             }`}
           >
-            <span>{m.icon}</span>
-            <span>{m.label}</span>
+            <span aria-hidden>{m.icon}</span>
+            <span>{t(`wheel.moods.${m.slug}`)}</span>
           </button>
         ))}
       </div>
 
       {/* Results Header */}
       <div className="flex items-center justify-between text-sm text-muted">
-        <p>
-          Showing <span className="font-bold text-primary">{filtered.length}</span> {t.itemsCount}
+        <p aria-live="polite">
+          {t.rich("collectionPage.showing", {
+            count: filtered.length,
+            b: (chunks) => <span className="font-bold text-primary">{chunks}</span>,
+          })}
         </p>
       </div>
 
       {/* Product Grid */}
       {filtered.length === 0 ? (
         <div className="rounded-3xl border border-line/60 bg-surface-2 p-12 text-center">
-          <p className="font-display text-lg font-semibold text-primary">{t.noResults}</p>
+          <p className="font-display text-lg font-semibold text-primary">{t("collectionPage.noResults")}</p>
           <button
             type="button"
-            onClick={() => {
-              setSelectedCategory("all");
-              setSelectedMood("all");
-              setSearchQuery("");
-            }}
+            onClick={resetFilters}
             className="mt-4 cursor-pointer inline-block rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-primary/90"
           >
-            Reset Filters
+            {t("collectionPage.reset")}
           </button>
         </div>
       ) : (
         <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
           {filtered.map((item) => {
-            const cat = categories.find((c) => c.slug === item.category);
+            const description = describe(item.slug);
             return (
-              <div
+              <TransitionLink
                 key={item.slug}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/60 bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-line"
+                href={productHref(item)}
+                aria-label={`${item.name} — ${t("collectionPage.viewProduct")}`}
+                className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line/60 bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-line focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 <div>
                   {/* Category Tag & New Badge */}
                   <div className="flex items-center justify-between gap-2">
                     <span className="rounded-full bg-surface-2 px-2.5 py-1 font-display text-[11px] font-semibold tracking-wider uppercase text-muted">
-                      {cat?.name}
+                      {t(`categories.${item.category}`)}
                     </span>
                     {item.isNew && (
                       <span className="rounded-full bg-accent/15 px-2.5 py-0.5 font-display text-[10px] font-bold text-accent uppercase tracking-wider">
-                        NEW
+                        {t("collectionPage.isNew")}
                       </span>
                     )}
                   </div>
@@ -202,9 +214,9 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                   <h3 className="font-display text-lg font-bold text-primary group-hover:text-accent transition-colors">
                     {item.name}
                   </h3>
-                  {item.description && (
+                  {description && (
                     <p className="mt-1.5 line-clamp-2 text-xs text-muted leading-relaxed">
-                      {item.description}
+                      {description}
                     </p>
                   )}
                 </div>
@@ -215,9 +227,9 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                     {item.moods.slice(0, 2).map((m) => (
                       <span
                         key={m}
-                        className="rounded-full bg-surface-2 px-2 py-0.5 text-[10px] font-medium text-muted capitalize"
+                        className="rounded-full bg-surface-2 px-2 py-0.5 text-[10px] font-medium text-muted"
                       >
-                        {m}
+                        {t(`wheel.moods.${m}`)}
                       </span>
                     ))}
                   </div>
@@ -227,7 +239,7 @@ export function CollectionClient({ initialCategory, translations: t }: Props) {
                     </span>
                   )}
                 </div>
-              </div>
+              </TransitionLink>
             );
           })}
         </div>

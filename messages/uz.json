@@ -1,7 +1,7 @@
 {
   "meta": {
     "homeTitle": "O‘zbekistonda ulgurji muzqaymoq ishlab chiqaruvchi va yetkazib beruvchi | Dairy Classic",
-    "homeDescription": "Dairy Classic 1996-yildan beri Toshkentda quyuq, qaymoqli muzqaymoq ishlab chiqaradi. Xaridorlar va butun O‘zbekiston bo‘ylab ulgurji hamkorlar uchun 44 xil mahsulot."
+    "homeDescription": "Dairy Classic 1996-yildan beri Toshkentda quyuq, qaymoqli muzqaymoq ishlab chiqaradi. Xaridorlar va butun O‘zbekiston bo‘ylab ulgurji hamkorlar uchun 42 xil mahsulot."
   },
   "a11y": {
     "skip": "Asosiy mazmunga o‘tish",
@@ -26,7 +26,7 @@
     "menu": "Menyu",
     "close": "Yopish",
     "flavours": "{count, plural, other {# ta ta’m}}",
-    "seeAll": "Barcha 44 tasi",
+    "seeAll": "Barcha 42 tasi",
     "callUs": "Qo‘ng‘iroq qiling",
     "follow": "Bizni kuzating"
   },
@@ -40,7 +40,11 @@
   },
   "hero": {
     "eyebrow": "1996-yildan · Toshkent · Muzqaymoq ishlab chiqaruvchi va ulgurji yetkazib beruvchi",
-    "titleLines": ["O‘zbekiston", "sevgan", "muzqaymoq"],
+    "titleLines": [
+      "O‘zbekiston",
+      "sevgan",
+      "muzqaymoq"
+    ],
     "sub": "O‘ttiz yildan beri eng sara tabiiy ingredientlardan tayyorlangan quyuq, qaymoqli muzqaymoq.",
     "ctaPrimary": "Kolleksiyani ko‘rish",
     "ctaSecondary": "Hamkor bo‘lish",
@@ -48,32 +52,60 @@
     "no": "№",
     "slides": [
       {
-        "id": "choco-vega",
-        "title": "Har bir tishlamdada sof lazzat.",
-        "subtitle": "1996-yildan beri Toshkentda tayyorlanadi.",
+        "id": "choco-dreams",
+        "title": "Har bir qoshiqda sof lazzat.",
+        "subtitle": "1996-yildan beri Toshkentda tayyorlanadigan boy shokolad.",
         "cta": "Mahsulotlarni ko‘rish",
-        "productLabel": "Vega · Shokolad va qovurilgan yeryong‘oq"
+        "productLabel": "Chocolate Dreams · Gold oilaviy idish"
       },
       {
-        "id": "classic-trio",
-        "title": "Sevimli ta’mingizni toping.",
-        "subtitle": "Qaymoqli klassika va yangi sevimli ta’mlar.",
+        "id": "french-vanilla",
+        "title": "Klassik ta’m, mayin qaymoqli lazzat.",
+        "subtitle": "Har bir dasturxon uchun xushbo‘y fransuz vanili.",
         "cta": "Muzqaymoqlarimiz",
-        "productLabel": "Golden Fantasy · French Vanilla · Vega"
+        "productLabel": "French Vanilla · Klassik idish"
       },
       {
-        "id": "berry-range",
-        "title": "Muzqaymoqdan lazzatlanishning boy usuli.",
-        "subtitle": "Yorqin ta’mlar, mayin tekstura, unutilmas lazzat.",
+        "id": "swirls-raspberry",
+        "title": "Malina va qaymoqning boy uyg‘unligi.",
+        "subtitle": "Yorqin malinali burmalar va mayin tekstura.",
         "cta": "Turkumga o‘tish",
-        "productLabel": "Delizia · Swirls Raspberry"
+        "productLabel": "Swirls Raspberry · Oilaviy idish"
       },
       {
-        "id": "pistachio-moments",
-        "title": "Eng shirin lahzalaringiz uchun yaratilgan.",
-        "subtitle": "Boy ta’m. Mayin tekstura. Oddiy quvonch.",
+        "id": "olino-biscuit",
+        "title": "Qarsildoq pechenye va mayin muzqaymoq.",
+        "subtitle": "Shokoladli qoplama va vanilli markaz uyg‘unligi.",
         "cta": "Kolleksiyani kashf eting",
-        "productLabel": "Pistachio · Oilaviy idish va eskimo"
+        "productLabel": "Olino · Shokoladli pechenye-sendvich"
+      },
+      {
+        "id": "bera-vega",
+        "title": "Qarsildoq yong‘oq va mayin plombir.",
+        "subtitle": "Qovurilgan funduk va shokolad qoplamali vanilli eskimo.",
+        "cta": "Eskimolarni ko‘rish",
+        "productLabel": "Bera / Vega · Shokolad va qovurilgan yong‘oq"
+      },
+      {
+        "id": "super-bricket",
+        "title": "Ikki ta’m, bitta klassik sendvich.",
+        "subtitle": "Qarsildoq pechenye orasida shokoladli va vanilli plombir.",
+        "cta": "Pechenyelarni ko‘rish",
+        "productLabel": "Super Bricket · Ikki qatlamli briket"
+      },
+      {
+        "id": "choco-boom",
+        "title": "Har bir konusda shokoladli lazzat.",
+        "subtitle": "Shokolad va qovurilgan yong‘oqli qarsildoq vafli konusi.",
+        "cta": "Konuslarni ko‘rish",
+        "productLabel": "Choco Boom · Shokolad-yong‘oqli konus"
+      },
+      {
+        "id": "super-twist",
+        "title": "Har bir konusda rezavor jem uyg‘unligi.",
+        "subtitle": "Shokoladli qoplama va yorqin rezavor jemli vafli konusi.",
+        "cta": "Konus tanlash",
+        "productLabel": "Super Twist · Rezavor jemli konus"
       }
     ]
   },
@@ -102,7 +134,11 @@
     "kicker": "Biz — Dairy Classic",
     "body": "1996-yildan beri muzqaymoqni eng sara ingredientlardan tayyorlaymiz. Har bir tishlam quyuq, qaymoqli va to‘yimli bo‘lishi kerak — abadiy klassikadan tortib yangi lazzatlargacha. Biz uchun ajoyib ta’m shunchaki va’da emas. Bu an’ana.",
     "link": "Bizning tarix",
-    "pillars": ["Sog‘lom hayot", "Tabiiy ingredientlar", "Zamonaviy zavod"]
+    "pillars": [
+      "Sog‘lom hayot",
+      "Tabiiy ingredientlar",
+      "Zamonaviy zavod"
+    ]
   },
   "marquee": {
     "label": "Bizning ta’mlar"
@@ -110,7 +146,13 @@
   "anatomy": {
     "eyebrow": "Eksponat · Choco Boom",
     "title": "Klassikaning anatomiyasi",
-    "parts": ["Qarsildoq vafli konus", "Shokoladli muzqaymoq", "Boy kakao yadrosi", "Qarsildoq shokolad qobig‘i", "Qovurilgan yeryong‘oq"],
+    "parts": [
+      "Qarsildoq vafli konus",
+      "Shokoladli muzqaymoq",
+      "Boy kakao yadrosi",
+      "Qarsildoq shokolad qobig‘i",
+      "Qovurilgan yeryong‘oq"
+    ],
     "tagline": "Hayratlanarli darajada mazali.",
     "hint": "360° aylantirish uchun pastga suring",
     "view": "Choco Boom bilan tanishing"
@@ -136,7 +178,7 @@
   "collection": {
     "eyebrow": "Kolleksiya",
     "title": "Olti klassika galereyasi",
-    "seeAll": "Barcha 44 tasi",
+    "seeAll": "Barcha 42 tasi",
     "taglines": {
       "cones": "Qarsildoq, qaymoqli va shokolad toji bilan.",
       "sticks": "Botirilgan, qoplangan, unutilmas.",
@@ -178,7 +220,7 @@
         "date": "Sentyabr 2026",
         "readTime": "5 daqiqa",
         "title": "O'zbekistonda 30 yillik shirin xotiralar",
-        "excerpt": "1996 yildagi ilk vanilli konussimon muzqaymoqdan bugungi 44 xil mahsulotgacha bo'lgan yo'l."
+        "excerpt": "1996 yildagi ilk vanilli konussimon muzqaymoqdan bugungi 42 xil mahsulotgacha bo'lgan yo'l."
       }
     }
   },
@@ -208,7 +250,10 @@
   },
   "partner": {
     "eyebrow": "Ulgurji savdo",
-    "titleLines": ["Toshkentda tayyorlangan.", "Butun O‘zbekiston sevadi."],
+    "titleLines": [
+      "Toshkentda tayyorlangan.",
+      "Butun O‘zbekiston sevadi."
+    ],
     "body": "Biz butun O‘zbekiston bo‘ylab do‘konlar, muzqaymoq kafelari, kafelar va distribyutorlarni ta’minlaymiz — Toshkentdan Samarqandgacha.",
     "statDaily": "muzqaymoq ta’mi va turlari",
     "statSince": "1996-yildan beri muzqaymoq tayyorlaymiz",
@@ -217,9 +262,324 @@
     "mapLabel": "Dairy Classic Toshkent va Samarqandda ko‘rsatilgan O‘zbekiston xaritasi",
     "tashkent": "Toshkent",
     "samarkand": "Samarqand",
-    "ctaLines": ["Muzqaymoq istadingizmi", "yoki savolingiz bormi?"],
+    "ctaLines": [
+      "Muzqaymoq istadingizmi",
+      "yoki savolingiz bormi?"
+    ],
     "ctaSub": "Savolingiz bormi yoki maxsus narsa izlayapsizmi? Sizdan eshitishdan xursand bo‘lamiz.",
     "contact": "Bog‘lanish",
     "whatsapp": "WhatsApp’da yozish"
+  },
+  "common": {
+    "home": "Bosh sahifa",
+    "collection": "Kolleksiya",
+    "author": "Muallif: {author}",
+    "byAuthor": "Muallif: {author}",
+    "call": "Qo‘ng‘iroq qilish {phone}",
+    "whatsappUs": "WhatsApp’da yozish",
+    "brandCity": "Dairy Classic Toshkent"
+  },
+  "storyPage": {
+    "eyebrowSuffix": "30 yillik ishtiyoq",
+    "bannerAlt": "Toshkentdagi Dairy Classic zamonaviy muzqaymoq zavodi",
+    "bannerTag": "Toshkentda ishlab chiqarilgan",
+    "bannerTitle": "1996-yildan beri Toshkentda g‘amxo‘rlik bilan tayyorlanadi",
+    "pillarsEyebrow": "Murosasiz standartlarimiz",
+    "pillarsTitle": "Dairy Classic’ning 3 ustuni",
+    "pillars": [
+      {
+        "title": "Sifatli sut mahsulotlari",
+        "description": "Muzqaymog‘imiz har bir qoshiqda mayin va to‘yimli ta’m berish uchun puxta tanlangan sut ingredientlari va qaymoqli aralashmalardan boshlanadi."
+      },
+      {
+        "title": "To‘yimli shokolad va qovurilgan yong‘oq",
+        "description": "Silliq shokolad qoplamasidan oltinrang qovurilgan yeryong‘oqqacha — sepkilarimiz va qatlamlarimiz har bir tishlashda yoqimli qarsillash beradi."
+      },
+      {
+        "title": "Toshkentdagi zamonaviy ishlab chiqarish",
+        "description": "Har bir partiya Toshkentdagi zamonaviy korxonamizda qat’iy gigiyena va sifat nazoratidan o‘tadi."
+      }
+    ],
+    "timelineEyebrow": "O‘sishning uch o‘n yilligi",
+    "timelineTitle": "30 yillik yo‘limiz",
+    "milestones": [
+      {
+        "title": "Toshkentdagi ilk muzqaymoq",
+        "description": "Dairy Classic bitta muzqaymoq apparati va oddiy orzu bilan boshlangan: mahalliy oilalarga to‘yimli, qaymoqli muzqaymoq ulashish."
+      },
+      {
+        "title": "Zamonaviy zavod",
+        "description": "Toshkentda asosiy zavodimizni qurdik va mukammal tuzilma hamda gigiyena uchun sovuq zanjirli zamonaviy pasterizatsiya va uzluksiz muzlatish tizimlarini joriy etdik."
+      },
+      {
+        "title": "Imzo eskimo va konuslar",
+        "description": "SuperChoc, Vega va qarsildoq Golden Fantasy vafli konuslari bilan O‘zbekistonning sevimli qarsillashini yaratdik — silliq shokolad qoplamasi va qovurilgan yeryong‘oq uyg‘unligi."
+      },
+      {
+        "title": "Butun mamlakat bo‘ylab sovutgichli transport",
+        "description": "Sovutgichli yetkazib berish tarmog‘imizni O‘zbekiston bo‘ylab kengaytirdik — Toshkentdan Samarqand, Buxoro va undan uzoqqacha sovuq zanjir bilan."
+      },
+      {
+        "title": "30 yil va 42 xil ta’m",
+        "description": "Bugun Dairy Classic 6 toifada 42 xil muzqaymoq ishlab chiqaradi — ularni butun O‘zbekiston bo‘ylab oilalar va savdo hamkorlari sevadi."
+      }
+    ],
+    "ctaEyebrow": "An’anani tatib ko‘ring",
+    "ctaTitle": "42 ta imzo ta’mimiz bilan tanishing",
+    "ctaBody": "Qarsildoq konuslardan oilaviy idishlargacha — Dairy Classic bilan o‘zingizning shirin lahzangizni toping.",
+    "ctaBrowse": "Kolleksiyani ko‘rish",
+    "ctaWholesale": "Ulgurji mijozlarga"
+  },
+  "blogPage": {
+    "intro": "O‘zbekistonning an’anaviy muzqaymoq brendidan sahna ortidagi hikoyalar, mahorat sirlari va yangiliklar.",
+    "articles": {
+      "fresh-milk-process": {
+        "author": "Dairy Classic bosh texnologi",
+        "content": [
+          "Toshkentdagi ishlab chiqarishimizda har bir ingredient partiyasi aralashtirish liniyasiga tushishdan oldin sifat, bir xillik va oziq-ovqat xavfsizligi bo‘yicha puxta tekshiriladi.",
+          "Dairy Classic har bir ta’mda o‘ziga xos mayin, baxmal kabi tuzilmani yaratish uchun sifatli sut ingredientlari va qaymoqni uyg‘unlashtiradi.",
+          "Aralashma meva pyuresi, kakao va shakar bilan ehtiyotkorlik bilan qo‘shiladi, so‘ng uzluksiz muzlatgichlardan o‘tkaziladi — shu tariqa mayda, mayin kristallar hosil bo‘ladi."
+        ]
+      },
+      "chocolate-crunch-secret": {
+        "author": "Mahsulot ishlab chiqish jamoasi",
+        "content": [
+          "Shokolad qobig‘i qarsillab sinib, so‘ng og‘izda mayin erishidan ko‘ra yoqimliroq narsa kam.",
+          "Sir — puxta temperlash va sovuqda qarsildoq qoladigan, og‘izda esa mayin eriydigan to‘yimli kakao qoplamasida.",
+          "Yeryong‘oq kichik partiyalarda oltinrang va xushbo‘y bo‘lguncha qovuriladi, so‘ng shokoladga qo‘shiladi — shuning uchun SuperChoc va Golden Fantasy’dagi har bir yong‘oq qarsildoq qoladi."
+        ]
+      },
+      "thirty-years-tashkent": {
+        "author": "Asoschilar oilasi",
+        "content": [
+          "1996-yil bahorida Toshkent ko‘chalari mustaqillik va yangi boshlanishlar ruhi bilan to‘lgan edi. Asoschilarimiz kichik ustaxonada oddiy va’da bilan ish boshladi: sifatdan hech qachon voz kechmaslik va har bir bolaga o‘z farzandimizdek munosabatda bo‘lish.",
+          "Oilalar Dairy Classic ta’mi boshqacha ekanini tezda payqadi — to‘yimliroq, tozaroq va tabiiy sut ta’miga boy. Bu haqdagi gap mahalladan mahallaga butun shahar bo‘ylab tarqaldi.",
+          "O‘ttiz yil o‘tib, o‘sha bolalarning ko‘pchiligi endi ota-ona bo‘lib, SuperTwist konuslari va Classic Cassatta tortlarini o‘z farzandlari bilan baham ko‘rmoqda. Butun mamlakatning tug‘ilgan kunlari, oilaviy kechki ovqatlari va quyoshli yoz kunlarining bir qismi bo‘lish biz uchun katta sharaf."
+        ]
+      }
+    }
+  },
+  "partnerPage": {
+    "eyebrowSuffix": "Muzqaymoq yetkazib berish tarmog‘i",
+    "title": "O‘zbekistonning yetakchi muzqaymoq ishlab chiqaruvchisi bilan hamkor bo‘ling",
+    "stats": {
+      "years": "Yillik tarix",
+      "flavours": "Muzqaymoq ta’mi",
+      "founded": "Toshkentda tashkil etilgan",
+      "categories": "Mahsulot toifasi"
+    },
+    "benefitsEyebrow": "Nega Dairy Classic",
+    "benefitsTitle": "Biznesingiz uchun ulgurji afzalliklar",
+    "benefits": [
+      {
+        "title": "Keng muzqaymoq assortimenti",
+        "description": "Do‘konlar, kafelar va supermarketlar uchun konuslar, eskimo, stakanchalar, pechenyeli sendvichlar va oilaviy idishlar."
+      },
+      {
+        "title": "Sovutgichli yetkazib berish",
+        "description": "Sovuq zanjirli logistika tarmog‘imiz Toshkent, Samarqand va atrof hududlarga sovutgichli transportda xizmat ko‘rsatadi."
+      },
+      {
+        "title": "Vitrina bo‘yicha yordam",
+        "description": "Do‘koningiz maydoniga mos brendli muzlatgich vitrinalari va savdo nuqtasi materiallarini ulgurji jamoamiz bilan to‘g‘ridan-to‘g‘ri muhokama qiling."
+      },
+      {
+        "title": "To‘g‘ridan-to‘g‘ri ulgurji yordam",
+        "description": "Toshkent va Samarqanddagi ulgurji jamoalarimiz bilan bevosita ishlang: oson buyurtma, zaxirani rejalashtirish va narxlar bo‘yicha savollar."
+      }
+    ],
+    "coverageEyebrow": "Yetkazib berish hududi",
+    "coverageTitle": "O‘zbekiston bo‘ylab sovutgichli yetkazib berish",
+    "coverageBody": "Sovutgichli yetkazib berish tarmog‘imiz asosiy hududlardagi savdo hamkorlariga, jumladan yozgi va bayram mavsumlarida ham xizmat ko‘rsatadi.",
+    "cities": [
+      {
+        "name": "Toshkent shahri va viloyati",
+        "hub": "Markaziy zavod va ulgurji markaz"
+      },
+      {
+        "name": "Samarqand markazi",
+        "hub": "Hududiy tarqatish markazi"
+      },
+      {
+        "name": "Buxoro va Navoiy",
+        "hub": "Rejali hududiy yetkazib berish"
+      },
+      {
+        "name": "Farg‘ona vodiysi (Andijon, Namangan)",
+        "hub": "Hududiy ulgurji tarqatish"
+      }
+    ],
+    "active": "Faol",
+    "ctaEyebrow": "Buyurtmani boshlang",
+    "ctaTitle": "Ulgurji savdo jamoamiz bilan bog‘laning",
+    "ctaBody": "Narxlar katalogi va muzlatgichlar haqida bilish uchun Toshkentdagi tarqatish ofisimizga qo‘ng‘iroq qiling yoki WhatsApp orqali yozing."
+  },
+  "contactPage": {
+    "metaTitle": "Aloqa va ish vaqti",
+    "metaDescription": "Toshkent va Samarqanddagi Dairy Classic bilan bog‘laning: telefon raqamlari, ofis manzillari, ulgurji so‘rovlar va WhatsApp orqali yordam.",
+    "eyebrowSuffix": "Jamoamiz bilan bog‘laning",
+    "title": "Dairy Classic bilan bog‘lanish",
+    "body": "Do‘koningiz uchun muzqaymoq buyurtma qilyapsizmi, tadbir rejalashtiryapsizmi yoki ta’mlarimiz haqida savolingiz bormi — Toshkent va Samarqanddagi jamoalarimiz yordam berishga tayyor.",
+    "tashkentTag": "Bosh ofis va zavod",
+    "tashkent": "Toshkent",
+    "tashkentCity": "Toshkent, O‘zbekiston",
+    "direct": "To‘g‘ridan-to‘g‘ri:",
+    "wholesale": "Ulgurji:",
+    "samarkandTag": "Hududiy logistika",
+    "samarkand": "Samarqand",
+    "samarkandCenter": "“Registon” tarqatish markazi",
+    "samarkandRegion": "Samarqand viloyati, O‘zbekiston",
+    "regionalHub": "Hududiy markaz:",
+    "email": "Elektron pochta:",
+    "hoursTag": "Ish vaqti",
+    "schedule": "Jadval",
+    "monFri": "Du – Ju:",
+    "saturday": "Shanba:",
+    "sunday": "Yakshanba:",
+    "closed": "Dam olish kuni",
+    "chat": "WhatsApp’da yozish",
+    "bizEyebrow": "Ulgurji va korporativ buyurtmalar",
+    "bizTitle": "Biznesingiz uchun Dairy Classic buyurtma qilishga tayyormisiz?",
+    "bizBody": "Sovutgichli yetkazib berish, muzlatgich vitrinalari va hajm bo‘yicha chegirmalar haqida bilish uchun savdo bo‘limimizga qo‘ng‘iroq qiling yoki ulgurji mijozlar sahifasiga o‘ting.",
+    "portal": "Ulgurji mijozlarga"
+  },
+  "faqPage": {
+    "metaTitle": "Ko‘p beriladigan savollar",
+    "metaDescription": "Dairy Classic muzqaymoqlari, ingredientlar, ulgurji yetkazib berish va O‘zbekiston bo‘ylab sovutgichli yetkazib berish haqida ko‘p beriladigan savollar.",
+    "eyebrowSuffix": "Foydali ma’lumot",
+    "title": "Ko‘p beriladigan savollar",
+    "body": "Muzqaymoqlarimiz, saqlash, ulgurji buyurtmalar va O‘zbekiston bo‘ylab yetkazib berish haqida bilishingiz kerak bo‘lgan hamma narsa.",
+    "groups": [
+      {
+        "category": "Ingredientlar va sifat",
+        "items": [
+          {
+            "q": "Dairy Classic muzqaymog‘ida qanday ingredientlar ishlatiladi?",
+            "a": "Muzqaymog‘imizni mayin va barqaror sifat uchun puxta tanlangan sut ingredientlari, qaymoq, kakao, meva pyuresi va xushbo‘ylantiruvchilardan tayyorlaymiz."
+          },
+          {
+            "q": "Dairy Classic ingredientlarni qanday tanlaydi?",
+            "a": "Ingredientlar va ishlab chiqarish jarayonlari oziq-ovqat xavfsizligi va sifatga e’tibor bilan tanlanadi: to‘yimli kakao qoplamasi va spirtsiz vanil xushbo‘ylantiruvchisi."
+          },
+          {
+            "q": "Dairy Classic muzqaymog‘i qayerda ishlab chiqariladi?",
+            "a": "Barcha 42 xil muzqaymog‘imiz 1996-yildan beri faoliyat yuritayotgan Toshkentdagi zamonaviy korxonamizda ishlab chiqariladi."
+          }
+        ]
+      },
+      {
+        "category": "Saqlash",
+        "items": [
+          {
+            "q": "Dairy Classic mahsulotlarini qanday saqlash kerak?",
+            "a": "Alohida qadoqlangan konuslar, eskimo, sendvichlar va oilaviy idishlarni muzlatilgan holda saqlang va qadoqda ko‘rsatilgan muddatdan oldin iste’mol qiling."
+          },
+          {
+            "q": "Nega Dairy Classic vafli konuslari bunchalik qarsildoq?",
+            "a": "Vafli konuslarni o‘zimiz pishiramiz va to‘ldirishdan oldin ichki qismini juda yupqa shokolad qatlami bilan qoplaymiz. Bu namlikdan himoya qiluvchi qatlam vaflini oxirgi tishlashgacha qarsildoq saqlaydi."
+          }
+        ]
+      },
+      {
+        "category": "Ulgurji va biznes uchun yetkazib berish",
+        "items": [
+          {
+            "q": "Do‘konim yoki supermarketim Dairy Classic’ni qanday sotishi mumkin?",
+            "a": "Ulgurji jamoamiz bilan telefon yoki WhatsApp orqali bog‘laning. Biz raqobatbardosh ulgurji narxlar, rejali sovutgichli yetkazib berishni taklif qilamiz va mos savdo nuqtalariga brendli muzlatgich vitrinalarini o‘rnatib beramiz."
+          },
+          {
+            "q": "Eng kam ulgurji buyurtma hajmi qancha?",
+            "a": "Eng kam buyurtma hajmi hududingizga bog‘liq. Toshkent shahrida eng kam buyurtma atigi 3 qutidan boshlanadi. Samarqand va boshqa hududlar uchun savdo jamoamiz boshlang‘ich to‘plamni tavsiya qiladi."
+          },
+          {
+            "q": "Kafe, restoran va keytering tadbirlariga yetkazib berasizmi?",
+            "a": "Ha. Biz 1 litrli oilaviy idishlar (Premium Chocolate, Pistachio, French Vanilla, Mango) va desert menyusi hamda bayramlar uchun ideal ko‘p qatlamli Cassatta tortlarini taklif qilamiz."
+          }
+        ]
+      }
+    ],
+    "stillTitle": "Savollaringiz qoldimi?",
+    "stillBody": "Toshkentdagi jamoamiz dushanbadan shanbagacha 9:00 dan 20:00 gacha yordam berishga tayyor.",
+    "contactUs": "Biz bilan bog‘laning",
+    "wholesale": "Ulgurji so‘rovlar"
+  },
+  "collectionPage": {
+    "intro": "1996-yildan beri Toshkentda sifatli sut ingredientlari va to‘yimli shokoladdan tayyorlangan barcha 42 xil ta’m bilan tanishing.",
+    "searchPlaceholder": "Muzqaymoqni nomi yoki ta’mi bo‘yicha qidiring...",
+    "searchIn": "Qidirish: {category}...",
+    "allProducts": "Barcha mahsulotlar",
+    "allCategories": "Barcha toifalar",
+    "filterByMood": "Ta’m",
+    "allMoods": "Barcha ta’mlar",
+    "showing": "Ko‘rsatilmoqda: <b>{count}</b> ta mahsulot",
+    "viewProduct": "Batafsil",
+    "noResults": "Filtrlaringizga mos muzqaymoq topilmadi.",
+    "reset": "Filtrlarni tozalash",
+    "isNew": "Yangi",
+    "categoryMetaTitle": "{category} kolleksiyasi",
+    "categoryMetaDescription": "Toshkentdagi Dairy Classic’ning “{category}” toifasidagi barcha muzqaymoq ta’mlari.",
+    "flavoursCount": "{count} xil ta’m"
+  },
+  "productPage": {
+    "metaTitle": "{name} muzqaymog‘i",
+    "metaDescription": "1996-yildan beri Toshkentda ishlab chiqariladigan Dairy Classic’ning mazali {name} muzqaymog‘i.",
+    "no": "№",
+    "isNew": "Yangi",
+    "collection": "{category} kolleksiyasi",
+    "craftedWith": "Tarkibi",
+    "craftedWithValue": "Sifatli sut mahsulotlari",
+    "origin": "Kelib chiqishi",
+    "originValue": "Toshkent, O‘zbekiston",
+    "heritage": "Tarix",
+    "heritageValue": "1996-yildan beri (30 yil)",
+    "standard": "Standart",
+    "standardValue": "Gigiyenik ishlab chiqarish",
+    "inquire": "WhatsApp’da so‘rash",
+    "whatsappText": "Assalomu alaykum, Dairy Classic! {name} buyurtma qilmoqchiman",
+    "backTo": "Ortga: {category}",
+    "moreFrom": "Kolleksiyadan yana",
+    "viewAll": "Barchasini ko‘rish ({count}) →"
+  },
+  "productDescriptions": {
+    "golden-fantasy": "Qarsildoq vafli konusdagi vanilli va shokoladli muzqaymoq, ustiga shokolad va qovurilgan yeryong‘oq sepilgan.",
+    "choco-boom": "Qarsildoq vafli konusdagi to‘yimli shokoladli muzqaymoq, ustiga qarsildoq qovurilgan yeryong‘oq sepilgan.",
+    "super-twist": "Qarsildoq vafli konus ichida shirin malina sousli vanilli muzqaymoq.",
+    "dice-n-slice": "Qarsildoq vafli konusdagi mayin findiq va atirgulli muzqaymoq.",
+    "twin-cone": "Qarsildoq vafli konusdagi asalli va vanilli pekan muzqaymog‘i.",
+    "top-fun": "Shirin apelsin sousli katta vafli konusdagi qaymoqli muzqaymoq.",
+    "capicon": "Katta vafli konusdagi haqiqiy kapuchino qahvali muzqaymoq.",
+    "super-choc": "Qalin shokolad qoplamali va yeryong‘oqli qaymoqli shokoladli eskimo.",
+    "vega": "Qarsildoq shokolad qobig‘i va qovurilgan yeryong‘oqli vanilli eskimo.",
+    "classic-vega": "Sutli shokolad bilan qoplangan qaymoqli vanilli eskimo.",
+    "new-classic": "Yarmi vanilli, yarmi shokoladli, sutli shokolad bilan qoplangan eskimo.",
+    "koffee-mokko": "Mayin qahva va shokoladli eskimo.",
+    "delizia": "Ichida shirin aralash rezavorlar bo‘lgan, shokolad bilan qoplangan uch qatlamli eskimo.",
+    "royal-fun": "Ichida nordon-shirin apelsin bo‘lgan, shokolad bilan qoplangan uch qatlamli eskimo.",
+    "pango": "Tetiklantiruvchi aralash rezavorli eskimo.",
+    "frutonia": "Mayin, qaymoqli tuzilmaga ega mevali tropik eskimo.",
+    "creamica-cheesecake": "Stakanchadagi ko‘k rezavor sousli qaymoqli ko‘k rezavorli chizkeyk muzqaymog‘i.",
+    "creamica-vanilla": "Ustiga shokolad va qovurilgan yeryong‘oq sepilgan stakanchadagi vanilli muzqaymoq.",
+    "creamica-biscuiti": "Stakanchadagi shirin pechenye ta’mli muzqaymoq.",
+    "ambroziya-mini-cup": "Kichik stakanchadagi shirin papayya bo‘lakchali mevali muzqaymoq.",
+    "orange-mini-cup": "Kichik stakanchadagi shirin apelsin sousli apelsinli muzqaymoq.",
+    "choco-chips-mini-cup": "Kichik stakanchadagi qarsildoq shokolad bo‘lakchali vanilli muzqaymoq.",
+    "cappuccino-mini-cup": "Kichik stakanchadagi to‘yimli kapuchino qahvali muzqaymoq.",
+    "round-pie": "Shokoladli pechenye va shokolad qoplamali dumaloq vanilli muzqaymoq sendvichi.",
+    "sandwich": "Ikki pechenye orasidagi, shokolad va yeryong‘oqqa botirilgan vanilli va shokoladli muzqaymoq.",
+    "bricket": "Ikki qarsildoq pechenye orasidagi vanilli va shokoladli muzqaymoq.",
+    "olino": "Sutli shokolad bilan qoplangan pechenye ta’mli muzqaymoq sendvichi.",
+    "pistachio": "Butun oila uchun 1 litrli idishdagi qaymoqli pistali muzqaymoq.",
+    "french-vanilla": "1 litrli idishdagi klassik fransuz vanilli muzqaymog‘i.",
+    "coffee-frenzy": "1 litrli idishdagi to‘yimli va qaymoqli qahvali muzqaymoq.",
+    "super-vanilla": "1 litrli idishdagi mayin va qaymoqli vanilli muzqaymoq.",
+    "chocolate-dream": "1 litrli idishdagi to‘yimli va mazali shokoladli muzqaymoq.",
+    "premium-chocolate": "1 litrli idishdagi to‘q kakaoli shokoladli muzqaymoq.",
+    "mango": "1 litrli idishdagi shirin va mevali mango muzqaymog‘i.",
+    "classic-delight": "Bitta 1 litrli idishda uchta mashhur muzqaymoq ta’mi.",
+    "raspberry-swirl": "1 litrli idishdagi shirin malina sousi aralashtirilgan vanilli muzqaymoq.",
+    "orange-swirl": "1 litrli idishdagi shirin apelsin sousi aralashtirilgan vanilli muzqaymoq.",
+    "chocolate-curls": "1 litrli idishdagi to‘yimli shokolad sousi aralashtirilgan vanilli muzqaymoq.",
+    "classic-cassatta": "Ustiga qovurilgan yeryong‘oq sepilgan an’anaviy ko‘p qatlamli muzqaymoq torti.",
+    "galaxy-cassatta": "Ustiga shokolad va qovurilgan yeryong‘oq sepilgan to‘yimli ko‘p qatlamli muzqaymoq torti."
   }
 }

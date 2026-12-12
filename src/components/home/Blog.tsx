@@ -63,7 +63,7 @@ export function Blog() {
                 key={post.slug}
                 className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-lg)] border border-line/60 bg-white shadow-xs transition-[transform,box-shadow] duration-500 ease-soft hover:-translate-y-1.5 hover:shadow-[var(--shadow-md)] max-sm:w-[82vw] max-sm:shrink-0 max-sm:snap-start"
               >
-                <TransitionLink href="/our-story" className="flex h-full flex-col">
+                <TransitionLink href={`/blog#${post.slug}`} className="flex h-full flex-col">
                   {/* Article Image Container */}
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-surface">
                     <Image

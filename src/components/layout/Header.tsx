@@ -86,7 +86,7 @@ export function Header({ menuOpen, onToggleMenu }: Props) {
 
         <div className="flex items-center justify-end gap-6 lg:gap-8">
           <div className="hidden items-center gap-8 lg:flex">
-            {navLink("/our-story", t("nav.blog"))}
+            {navLink("/blog", t("nav.blog"))}
             {navLink("/partner", t("nav.partner"))}
           </div>
           <LangSwitch className="hidden md:block" />

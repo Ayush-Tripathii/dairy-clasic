@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { MQ } from "@/lib/motion";
 import { productHref, products, type Product } from "@/lib/catalog";
@@ -10,6 +10,9 @@ import { TransitionLink } from "@/components/ui/TransitionLink";
 const withImages = products.filter((p) => p.image);
 const rowA = withImages.filter((_, i) => i % 2 === 0);
 const rowB = withImages.filter((_, i) => i % 2 === 1);
+
+/** Marquee speed in px per second — same for both rows. Lower = slower. */
+const MARQUEE_SPEED = 70;
 
 type HoveredProduct = {
   product: Product;
@@ -92,6 +95,23 @@ export function ProductMarquee() {
   const root = useRef<HTMLElement>(null);
   const [hovered, setHovered] = useState<HoveredProduct | null>(null);
 
+  // Each track loops over half its width (items + duplicate), so duration = halfWidth / speed.
+  useEffect(() => {
+    const section = root.current;
+    if (!section) return;
+    const tracks = Array.from(section.querySelectorAll<HTMLElement>("[data-track]"));
+    const apply = () => {
+      for (const track of tracks) {
+        const half = track.scrollWidth / 2;
+        if (half > 0) track.style.setProperty("--marquee-dur", `${(half / MARQUEE_SPEED).toFixed(2)}s`);
+      }
+    };
+    apply();
+    const ro = new ResizeObserver(apply);
+    tracks.forEach((t) => ro.observe(t));
+    return () => ro.disconnect();
+  }, []);
+
   const handleHoverStart = useCallback((product: Product, el: HTMLElement) => {
     if (!window.matchMedia(MQ.finePointer).matches) return;
     const section = root.current;
@@ -99,7 +119,7 @@ export function ProductMarquee() {
     const thumb = el.querySelector<HTMLElement>("[data-thumb]") ?? el;
     const thumbRect = thumb.getBoundingClientRect();
     const secRect = section.getBoundingClientRect();
-    const circleRadius = 80;
+    const circleRadius = 112;
     const rawX = thumbRect.left + thumbRect.width / 2 - secRect.left;
     const clampedX = Math.max(circleRadius + 12, Math.min(secRect.width - circleRadius - 12, rawX));
     const y = thumbRect.top + thumbRect.height / 2 - secRect.top;
@@ -124,7 +144,7 @@ export function ProductMarquee() {
         <div
           key={hovered.product.slug}
           aria-hidden
-          className="marquee-pop pointer-events-none absolute z-50 size-32 sm:size-36 md:size-40 rounded-full border-2 border-white bg-surface shadow-[0_24px_48px_-12px_rgba(59,24,18,0.3)] ring-1 ring-line"
+          className="marquee-pop pointer-events-none absolute z-50 size-40 sm:size-48 md:size-56 rounded-full border-2 border-white bg-surface shadow-[0_24px_48px_-12px_rgba(59,24,18,0.3)] ring-1 ring-line"
           style={{
             left: hovered.x,
             top: hovered.y,
@@ -134,8 +154,8 @@ export function ProductMarquee() {
             src={hovered.product.render ?? hovered.product.image!}
             alt=""
             fill
-            sizes="160px"
-            className="object-contain p-3 drop-shadow-[0_10px_18px_rgba(59,24,18,0.22)]"
+            sizes="224px"
+            className="object-contain p-2 drop-shadow-[0_10px_18px_rgba(59,24,18,0.22)]"
           />
         </div>
       )}

@@ -16,6 +16,7 @@ const tints = ["var(--tint-sticks)", "var(--tint-cones)", "var(--tint-cassatta)"
 /** §7 — pinned vertical-to-horizontal scroll carousel with progress bar on both mobile and desktop. */
 export function FreshOffTheLine() {
   const t = useTranslations("fresh");
+  const tDesc = useTranslations("productDescriptions");
   const root = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -170,7 +171,7 @@ export function FreshOffTheLine() {
                 </div>
               </div>
               <h3 className="font-display text-[clamp(1.35rem,2vw,1.85rem)] leading-none font-extrabold tracking-[-0.03em] text-primary uppercase">{p.name}</h3>
-              {p.description && <p className="mt-2 sm:mt-3 line-clamp-3 text-[0.92rem] leading-snug text-primary/80">{p.description}</p>}
+              {tDesc.has(p.slug) && <p className="mt-2 sm:mt-3 line-clamp-3 text-[0.92rem] leading-snug text-primary/80">{tDesc(p.slug)}</p>}
               <TransitionLink href={productHref(p)} className="group mt-auto inline-flex items-center gap-2 pt-3 sm:pt-5 font-display text-sm font-semibold text-primary">
                 <span className="link-draw">{t("view")}</span>
                 <span className="sr-only">{p.name}</span>

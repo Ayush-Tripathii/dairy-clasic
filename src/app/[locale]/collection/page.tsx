@@ -28,24 +28,12 @@ export default async function CollectionPage() {
             {t("collection.title")}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-            Explore all 44 flavours crafted with quality dairy ingredients and rich chocolate in Tashkent since 1996.
+            {t("collectionPage.intro")}
           </p>
         </div>
 
         {/* Interactive Filterable Catalog */}
-        <CollectionClient
-          translations={{
-            title: t("collection.title"),
-            eyebrow: t("collection.eyebrow"),
-            searchPlaceholder: "Search ice creams by name or flavour...",
-            allCategories: "All Products",
-            filterByMood: "Flavour Mood",
-            allMoods: "All Moods",
-            itemsCount: "products",
-            viewProduct: "View Details",
-            noResults: "No ice creams found matching your filters.",
-          }}
-        />
+        <CollectionClient />
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 {
   "meta": {
     "homeTitle": "Dairy Classic | Wholesale Ice Cream Maker in Uzbekistan",
-    "homeDescription": "Dairy Classic has been making delicious, high-quality ice cream in Tashkent since 1996. We make 44 kinds of cones, sticks, cups, biscuits, and family tubs for shops and families across Uzbekistan."
+    "homeDescription": "Dairy Classic has been making delicious, high-quality ice cream in Tashkent since 1996. We make 42 kinds of cones, sticks, cups, biscuits, and family tubs for shops and families across Uzbekistan."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -26,7 +26,7 @@
     "menu": "Menu",
     "close": "Close",
     "flavours": "{count, plural, one {# flavour} other {# flavours}}",
-    "seeAll": "See all 44 products",
+    "seeAll": "See all 42 products",
     "callUs": "Call us",
     "follow": "Follow us"
   },
@@ -52,32 +52,60 @@
     "no": "No.",
     "slides": [
       {
-        "id": "choco-vega",
-        "title": "Pure pleasure in every bite.",
-        "subtitle": "Crafted in Tashkent since 1996.",
+        "id": "choco-dreams",
+        "title": "Pure pleasure in every scoop.",
+        "subtitle": "Rich dark chocolate crafted in Tashkent since 1996.",
         "cta": "Explore Products",
-        "productLabel": "Vega · Chocolate & Roasted Peanuts"
+        "productLabel": "Chocolate Dreams · Gold Family Tub"
       },
       {
-        "id": "classic-trio",
-        "title": "Find your favourite flavour.",
-        "subtitle": "Creamy classics and indulgent new favourites.",
+        "id": "french-vanilla",
+        "title": "Simply classic, endlessly creamy.",
+        "subtitle": "Smooth French vanilla bean ice cream for every table.",
         "cta": "See Our Ice Creams",
-        "productLabel": "Golden Fantasy · French Vanilla · Vega"
+        "productLabel": "French Vanilla · Classic Tub"
       },
       {
-        "id": "berry-range",
-        "title": "A richer way to enjoy ice cream.",
-        "subtitle": "Bold flavours, smooth texture, unforgettable taste.",
+        "id": "swirls-raspberry",
+        "title": "A richer way to enjoy berry swirls.",
+        "subtitle": "Velvety cream ribboned with vibrant raspberry flavour.",
         "cta": "Shop the Range",
-        "productLabel": "Delizia · Swirls Raspberry"
+        "productLabel": "Swirls Raspberry · Family Tub"
       },
       {
-        "id": "pistachio-moments",
-        "title": "Made for your sweetest moments.",
-        "subtitle": "Rich flavour. Smooth texture. Simple joy.",
+        "id": "olino-biscuit",
+        "title": "Crunch meets creamy indulgence.",
+        "subtitle": "Chocolate-coated cocoa biscuit with a silky vanilla core.",
         "cta": "Discover the Collection",
-        "productLabel": "Pistachio · Family Tub & Bar"
+        "productLabel": "Olino · Chocolate Biscuit Sandwich"
+      },
+      {
+        "id": "bera-vega",
+        "title": "Bold crunch, creamy heart.",
+        "subtitle": "Roasted hazelnuts & crisp chocolate shell over smooth vanilla.",
+        "cta": "Explore Sticks",
+        "productLabel": "Bera / Vega · Chocolate & Roasted Nuts"
+      },
+      {
+        "id": "super-bricket",
+        "title": "Two flavours, one classic bite.",
+        "subtitle": "Chocolate and vanilla plombir layered between crisp biscuits.",
+        "cta": "Explore Biscuits",
+        "productLabel": "Super Bricket · Twin-Flavour Biscuit Sandwich"
+      },
+      {
+        "id": "choco-boom",
+        "title": "Every cone, a chocolate rush.",
+        "subtitle": "Crisp waffle cone crowned with chocolate and roasted nuts.",
+        "cta": "Explore Cones",
+        "productLabel": "Choco Boom · Chocolate Nut Cone"
+      },
+      {
+        "id": "super-twist",
+        "title": "Sweet berry swirl in every cone.",
+        "subtitle": "Chocolate-dipped waffle cone with a vibrant berry jam centre.",
+        "cta": "Shop Cones",
+        "productLabel": "Super Twist · Berry Jam & Vanilla Cone"
       }
     ]
   },
@@ -150,7 +178,7 @@
   "collection": {
     "eyebrow": "Our Ice Cream Collection",
     "title": "Explore our 6 ice cream categories",
-    "seeAll": "View all 44 products",
+    "seeAll": "View all 42 products",
     "taglines": {
       "cones": "Crispy waffle cones filled with rich ice cream and chocolate.",
       "sticks": "Ice cream bars dipped in thick chocolate and crunchy nuts.",
@@ -192,7 +220,7 @@
         "date": "September 2026",
         "readTime": "5 min read",
         "title": "30 Years of Sweet Memories Across Uzbekistan",
-        "excerpt": "From our very first vanilla cone in 1996 to 44 favourites today — the story of Uzbekistan's beloved family ice cream maker."
+        "excerpt": "From our very first vanilla cone in 1996 to 42 favourites today — the story of Uzbekistan's beloved family ice cream maker."
       }
     }
   },
@@ -241,5 +269,317 @@
     "ctaSub": "Contact our friendly team today to order ice cream, ask questions, or discuss wholesale pricing.",
     "contact": "Call Us",
     "whatsapp": "Chat on WhatsApp"
+  },
+  "common": {
+    "home": "Home",
+    "collection": "Collection",
+    "author": "Author: {author}",
+    "byAuthor": "By {author}",
+    "call": "Call {phone}",
+    "whatsappUs": "WhatsApp Us",
+    "brandCity": "Dairy Classic Tashkent"
+  },
+  "storyPage": {
+    "eyebrowSuffix": "30 Years of Passion",
+    "bannerAlt": "Dairy Classic modern ice cream plant in Tashkent",
+    "bannerTag": "Made in Tashkent",
+    "bannerTitle": "Crafted with Care in Tashkent Since 1996",
+    "pillarsEyebrow": "Our Uncompromising Standards",
+    "pillarsTitle": "The 3 Pillars of Dairy Classic",
+    "pillars": [
+      {
+        "title": "Quality Dairy Ingredients",
+        "description": "Our ice cream begins with carefully selected dairy ingredients and creamy blends crafted for a smooth, rich texture in every scoop."
+      },
+      {
+        "title": "Rich Chocolate & Roasted Nuts",
+        "description": "From smooth chocolate coatings to golden roasted peanuts, our toppings and swirls deliver a satisfying crunch in every bite."
+      },
+      {
+        "title": "Modern Tashkent Facility",
+        "description": "Every batch is crafted with strict hygiene and quality checks at our modern facility in Tashkent."
+      }
+    ],
+    "timelineEyebrow": "Three Decades of Growth",
+    "timelineTitle": "Our Journey Over 30 Years",
+    "milestones": [
+      {
+        "title": "The First Scoop in Tashkent",
+        "description": "Dairy Classic was founded with a single artisanal ice cream machine and a simple dream: to bring rich, creamy ice cream to local families."
+      },
+      {
+        "title": "Modern Churning Plant",
+        "description": "We built our flagship plant in Tashkent, introducing state-of-the-art cold-chain pasteurization and continuous churning systems to ensure unmatched texture and hygiene."
+      },
+      {
+        "title": "Signature Bars & Cones Launch",
+        "description": "Created Uzbekistan's favourite crunch with SuperChoc, Vega, and the crispy Golden Fantasy waffle cone line, pairing smooth chocolate coatings with roasted peanuts."
+      },
+      {
+        "title": "Nationwide Cold Fleet",
+        "description": "Expanded our refrigerated delivery network across Uzbekistan, supporting cold-chain transport from Tashkent to Samarkand, Bukhara, and beyond."
+      },
+      {
+        "title": "Celebrating 30 Years & 42 Flavours",
+        "description": "Today, Dairy Classic produces 42 distinctive ice creams across 6 categories, enjoyed by families and retail partners across Uzbekistan."
+      }
+    ],
+    "ctaEyebrow": "Taste the Tradition",
+    "ctaTitle": "Explore Our 42 Signature Flavours",
+    "ctaBody": "From crispy cones to rich family tubs, find your next sweet moment with Dairy Classic.",
+    "ctaBrowse": "Browse Collection",
+    "ctaWholesale": "Wholesale Portal"
+  },
+  "blogPage": {
+    "intro": "Discover behind-the-scenes stories, artisanal crafting secrets, and updates from Uzbekistan's heritage ice cream brand.",
+    "articles": {
+      "fresh-milk-process": {
+        "author": "Dairy Classic Master Churner",
+        "content": [
+          "At our Tashkent production facility, every ingredient batch undergoes careful quality, consistency, and food safety checks before entering our mixing line.",
+          "Dairy Classic blends quality dairy ingredients and cream to create our signature smooth, velvety mouthfeel across every flavour.",
+          "The mix is gently blended with fruit purees, cocoa, and sugar before passing through our continuous freezers to create smooth, fine ice crystals."
+        ]
+      },
+      "chocolate-crunch-secret": {
+        "author": "Product Innovation Team",
+        "content": [
+          "There is nothing quite as satisfying as the sound and feel of biting into a chocolate shell that snaps cleanly before melting smoothly on your tongue.",
+          "The secret lies in careful tempering and rich cocoa coatings formulated to stay snappy when cold and dissolve smoothly upon contact.",
+          "Fresh peanuts are roasted in small batches until golden brown and aromatic, then folded into our chocolate bath so every nut in SuperChoc and Golden Fantasy stays crisp."
+        ]
+      },
+      "thirty-years-tashkent": {
+        "author": "Founding Family",
+        "content": [
+          "In the spring of 1996, the streets of Tashkent were filled with the lively energy of independence and new beginnings. Our founders started in a modest workshop with a simple vow: never compromise on quality, and treat every child as if they were our own.",
+          "Families quickly noticed that Dairy Classic tasted different — richer, cleaner, and full of natural milk flavor. Word of mouth spread from neighborhood mahallas across the entire city.",
+          "Thirty years later, many of those children are now parents sharing SuperTwist cones and Classic Cassatta cakes with their own children. We are deeply humbled to be part of the nation's birthdays, family dinners, and sunny summer afternoons."
+        ]
+      }
+    }
+  },
+  "partnerPage": {
+    "eyebrowSuffix": "Ice Cream Supply Network",
+    "title": "Partner with Uzbekistan's Leading Ice Cream Maker",
+    "stats": {
+      "years": "Years of Heritage",
+      "flavours": "Ice Cream Flavours",
+      "founded": "Founded in Tashkent",
+      "categories": "Product Categories"
+    },
+    "benefitsEyebrow": "Why Choose Dairy Classic",
+    "benefitsTitle": "Wholesale Advantages for Your Business",
+    "benefits": [
+      {
+        "title": "Wide Ice Cream Range",
+        "description": "Explore cones, bars, cups, biscuit sandwiches, and family tubs tailored for shops, cafes, and supermarkets."
+      },
+      {
+        "title": "Refrigerated Delivery",
+        "description": "Our cold-chain logistics network serves Tashkent, Samarkand, and surrounding regions with refrigerated transport."
+      },
+      {
+        "title": "Retail Display Support",
+        "description": "Discuss branded display freezer options and point-of-sale materials suited to your store space directly with our wholesale team."
+      },
+      {
+        "title": "Direct Wholesale Support",
+        "description": "Work directly with our Tashkent and Samarkand wholesale teams for straightforward ordering, stock planning, and pricing inquiries."
+      }
+    ],
+    "coverageEyebrow": "Distribution Coverage",
+    "coverageTitle": "Refrigerated Cold Delivery Across Uzbekistan",
+    "coverageBody": "Our refrigerated delivery network serves retail partners across key regions throughout peak summer and holiday seasons.",
+    "cities": [
+      {
+        "name": "Tashkent City & Region",
+        "hub": "Central Factory & Wholesale Hub"
+      },
+      {
+        "name": "Samarkand Hub",
+        "hub": "Regional Distribution Hub"
+      },
+      {
+        "name": "Bukhara & Navoi",
+        "hub": "Scheduled Regional Delivery"
+      },
+      {
+        "name": "Fergana Valley (Andijan, Namangan)",
+        "hub": "Regional Wholesale Distribution"
+      }
+    ],
+    "active": "Active",
+    "ctaEyebrow": "Start Your Order",
+    "ctaTitle": "Speak with Our Wholesale Sales Team",
+    "ctaBody": "Call our Tashkent distribution office directly or send a message via WhatsApp for pricing catalogs and freezers."
+  },
+  "contactPage": {
+    "metaTitle": "Contact & Working Hours",
+    "metaDescription": "Get in touch with Dairy Classic in Tashkent and Samarkand. Phone numbers, office locations, wholesale inquiries, and WhatsApp support.",
+    "eyebrowSuffix": "Reach Our Team",
+    "title": "Contact Dairy Classic",
+    "body": "Whether you are ordering ice cream for your store, planning an event, or have a question about our flavours, our Tashkent and Samarkand teams are here to help.",
+    "tashkentTag": "Head Office & Plant",
+    "tashkent": "Tashkent",
+    "tashkentCity": "Tashkent, Uzbekistan",
+    "direct": "Direct:",
+    "wholesale": "Wholesale:",
+    "samarkandTag": "Regional Logistics",
+    "samarkand": "Samarkand",
+    "samarkandCenter": "Registan Distribution Center",
+    "samarkandRegion": "Samarkand Region, Uzbekistan",
+    "regionalHub": "Regional Hub:",
+    "email": "Email:",
+    "hoursTag": "Working Hours",
+    "schedule": "Schedule",
+    "monFri": "Mon – Fri:",
+    "saturday": "Saturday:",
+    "sunday": "Sunday:",
+    "closed": "Closed",
+    "chat": "Chat on WhatsApp",
+    "bizEyebrow": "Wholesale & Business Orders",
+    "bizTitle": "Ready to Order Dairy Classic for Your Business?",
+    "bizBody": "Call our sales department or visit our wholesale portal to learn about refrigerated deliveries, display freezers, and volume discounts.",
+    "portal": "Wholesale Portal"
+  },
+  "faqPage": {
+    "metaTitle": "Frequently Asked Questions",
+    "metaDescription": "Common questions about Dairy Classic ice creams, ingredients, wholesale supply, and cold delivery in Uzbekistan.",
+    "eyebrowSuffix": "Helpful Information",
+    "title": "Frequently Asked Questions",
+    "body": "Everything you need to know about our ice creams, storage tips, wholesale orders, and distribution in Uzbekistan.",
+    "groups": [
+      {
+        "category": "Ingredients & Quality",
+        "items": [
+          {
+            "q": "What ingredients does Dairy Classic use in its ice cream?",
+            "a": "We craft our ice cream with carefully selected dairy ingredients, cream, cocoa, fruit purees, and flavourings sourced for smooth, consistent quality."
+          },
+          {
+            "q": "How are Dairy Classic ingredients selected?",
+            "a": "Our ingredients and production processes are selected with care for food safety and quality, using rich cocoa coatings and alcohol-free vanilla flavouring."
+          },
+          {
+            "q": "Where is Dairy Classic ice cream made?",
+            "a": "All 42 of our ice cream flavours are made at our modern facility in Tashkent, Uzbekistan, operating since 1996."
+          }
+        ]
+      },
+      {
+        "category": "Storage & Care",
+        "items": [
+          {
+            "q": "How should Dairy Classic products be stored?",
+            "a": "Our individually wrapped cones, bars, sandwiches, and family tubs should be kept properly frozen and enjoyed before the best-before date printed on the package."
+          },
+          {
+            "q": "Why are Dairy Classic waffle cones so crispy?",
+            "a": "We bake our waffle cones fresh in-house and spray the inside with a delicate micro-layer of pure chocolate before filling. This moisture barrier keeps the waffle crisp until the very last bite."
+          }
+        ]
+      },
+      {
+        "category": "Wholesale & Business Supply",
+        "items": [
+          {
+            "q": "How can my grocery store or supermarket sell Dairy Classic?",
+            "a": "Contact our wholesale team via phone or WhatsApp. We provide competitive trade pricing, scheduled refrigerated delivery, and can install branded display freezers for qualified retailers."
+          },
+          {
+            "q": "What is the minimum wholesale order quantity?",
+            "a": "Minimum order sizes depend on your location. Within Tashkent City, minimum orders start from just 3 cartons. For Samarkand and regional shipments, our sales team will recommend a starter bundle."
+          },
+          {
+            "q": "Do you supply cafes, restaurants, and catering events?",
+            "a": "Yes. We offer 1-litre family tubs (Premium Chocolate, Pistachio, French Vanilla, Mango) and multi-layer Cassatta cakes that are ideal for dessert menus and celebrations."
+          }
+        ]
+      }
+    ],
+    "stillTitle": "Still have questions?",
+    "stillBody": "Our team in Tashkent is ready to assist you Monday to Saturday from 9:00 AM to 8:00 PM.",
+    "contactUs": "Contact Us",
+    "wholesale": "Wholesale Inquiries"
+  },
+  "collectionPage": {
+    "intro": "Explore all 42 flavours crafted with quality dairy ingredients and rich chocolate in Tashkent since 1996.",
+    "searchPlaceholder": "Search ice creams by name or flavour...",
+    "searchIn": "Search in {category}...",
+    "allProducts": "All Products",
+    "allCategories": "All Categories",
+    "filterByMood": "Flavour Mood",
+    "allMoods": "All Moods",
+    "showing": "Showing <b>{count}</b> {count, plural, one {product} other {products}}",
+    "viewProduct": "View Details",
+    "noResults": "No ice creams found matching your filters.",
+    "reset": "Reset Filters",
+    "isNew": "New",
+    "categoryMetaTitle": "{category} Collection",
+    "categoryMetaDescription": "Discover all {category} ice cream flavours by Dairy Classic in Tashkent.",
+    "flavoursCount": "{count} {count, plural, one {Flavour} other {Flavours}}"
+  },
+  "productPage": {
+    "metaTitle": "{name} Ice Cream",
+    "metaDescription": "Delicious {name} ice cream by Dairy Classic, made in Tashkent since 1996.",
+    "no": "No.",
+    "isNew": "New",
+    "collection": "{category} Collection",
+    "craftedWith": "Crafted With",
+    "craftedWithValue": "Quality Dairy",
+    "origin": "Origin",
+    "originValue": "Tashkent, Uzbekistan",
+    "heritage": "Heritage",
+    "heritageValue": "Since 1996 (30 Years)",
+    "standard": "Standard",
+    "standardValue": "Hygienic Production",
+    "inquire": "Inquire on WhatsApp",
+    "whatsappText": "Hello Dairy Classic, I am interested in ordering {name}",
+    "backTo": "Back to {category}",
+    "moreFrom": "More From",
+    "viewAll": "View all ({count}) →"
+  },
+  "productDescriptions": {
+    "golden-fantasy": "Vanilla and chocolate ice cream in a crispy waffle cone, topped with chocolate and roasted peanuts.",
+    "choco-boom": "Rich chocolate ice cream in a crispy waffle cone, topped with crunchy roasted peanuts.",
+    "super-twist": "Vanilla ice cream with sweet raspberry sauce inside a crispy waffle cone.",
+    "dice-n-slice": "Smooth hazelnut and rose ice cream in a crispy waffle cone.",
+    "twin-cone": "Honey and vanilla pecan ice cream in a crispy waffle cone.",
+    "top-fun": "Creamy ice cream in a large waffle cone with a sweet orange fruit sauce.",
+    "capicon": "Real cappuccino coffee ice cream in a large waffle cone.",
+    "super-choc": "Creamy chocolate ice cream bar with a thick chocolate coating and peanuts.",
+    "vega": "Vanilla ice cream bar with a crunchy chocolate shell and roasted peanuts.",
+    "classic-vega": "Creamy vanilla ice cream bar coated in milk chocolate.",
+    "new-classic": "Half vanilla and half chocolate ice cream bar coated in milk chocolate.",
+    "koffee-mokko": "Smooth coffee and chocolate ice cream bar.",
+    "delizia": "Three-layer ice cream bar with chocolate coating and sweet mixed berries inside.",
+    "royal-fun": "Three-layer ice cream bar with chocolate coating and tangy orange inside.",
+    "pango": "Refreshing mixed berry ice cream bar.",
+    "frutonia": "Fruity tropical ice cream bar with a smooth, creamy texture.",
+    "creamica-cheesecake": "Creamy blueberry cheesecake ice cream with blueberry sauce in a cup.",
+    "creamica-vanilla": "Vanilla ice cream in a cup topped with chocolate and roasted peanuts.",
+    "creamica-biscuiti": "Sweet biscuit-flavoured ice cream in a cup.",
+    "ambroziya-mini-cup": "Fruity ice cream with pieces of sweet papaya in a small cup.",
+    "orange-mini-cup": "Orange ice cream with sweet orange fruit sauce in a small cup.",
+    "choco-chips-mini-cup": "Vanilla ice cream with crunchy chocolate chips in a small cup.",
+    "cappuccino-mini-cup": "Rich cappuccino coffee ice cream in a small cup.",
+    "round-pie": "Round vanilla ice cream sandwich with chocolate cookies and chocolate coating.",
+    "sandwich": "Vanilla and chocolate ice cream between two biscuits, dipped in chocolate and peanuts.",
+    "bricket": "Vanilla and chocolate ice cream between two crispy biscuits.",
+    "olino": "Biscuit-flavoured ice cream sandwich coated in milk chocolate.",
+    "pistachio": "Creamy pistachio ice cream in a 1-litre tub for the whole family.",
+    "french-vanilla": "Classic French vanilla ice cream in a 1-litre tub.",
+    "coffee-frenzy": "Rich and creamy coffee ice cream in a 1-litre tub.",
+    "super-vanilla": "Smooth and creamy vanilla ice cream in a 1-litre tub.",
+    "chocolate-dream": "Rich and delicious chocolate ice cream in a 1-litre tub.",
+    "premium-chocolate": "Dark cocoa chocolate ice cream in a 1-litre tub.",
+    "mango": "Sweet and fruity mango ice cream in a 1-litre tub.",
+    "classic-delight": "Three popular ice cream flavours together in one 1-litre tub.",
+    "raspberry-swirl": "Vanilla ice cream swirled with sweet raspberry sauce in a 1-litre tub.",
+    "orange-swirl": "Vanilla ice cream swirled with sweet orange sauce in a 1-litre tub.",
+    "chocolate-curls": "Vanilla ice cream swirled with rich chocolate sauce in a 1-litre tub.",
+    "classic-cassatta": "Traditional multi-layer ice cream cake topped with roasted peanuts.",
+    "galaxy-cassatta": "Rich multi-layer ice cream cake topped with chocolate and roasted peanuts."
   }
 }

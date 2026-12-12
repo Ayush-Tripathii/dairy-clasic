@@ -11,59 +11,26 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
+/** Copy lives in messages: blog.items.<slug> (card fields) and blogPage.articles.<slug> (author, body). */
 const ARTICLES = [
-  {
-    slug: "fresh-milk-process",
-    title: "Inside Our Modern Tashkent Ice Cream Plant",
-    tag: "Behind the Scenes",
-    date: "November 2026",
-    readTime: "4 min read",
-    author: "Dairy Classic Master Churner",
-    image: "/images/story/factory.webp",
-    excerpt:
-      "A behind-the-scenes look inside our modern Tashkent plant, where quality dairy ingredients are churned into delicious, creamy ice cream.",
-    content: [
-      "At our Tashkent production facility, every ingredient batch undergoes careful quality, consistency, and food safety checks before entering our mixing line.",
-      "Dairy Classic blends quality dairy ingredients and cream to create our signature smooth, velvety mouthfeel across every flavour.",
-      "The mix is gently blended with fruit purees, cocoa, and sugar before passing through our continuous freezers to create smooth, fine ice crystals.",
-    ],
-  },
-  {
-    slug: "chocolate-crunch-secret",
-    title: "The Art of the Crunch: Pure Chocolate & Roasted Peanuts",
-    tag: "Flavour Secrets",
-    date: "October 2026",
-    readTime: "3 min read",
-    author: "Product Innovation Team",
-    image: "/images/scenes/creamica-burst.webp",
-    excerpt:
-      "Discover how smooth chocolate coatings and roasted peanuts give our SuperChoc, Vega, and Sandwich their signature crisp, satisfying bite.",
-    content: [
-      "There is nothing quite as satisfying as the sound and feel of biting into a chocolate shell that snaps cleanly before melting smoothly on your tongue.",
-      "The secret lies in careful tempering and rich cocoa coatings formulated to stay snappy when cold and dissolve smoothly upon contact.",
-      "Fresh peanuts are roasted in small batches until golden brown and aromatic, then folded into our chocolate bath so every nut in SuperChoc and Golden Fantasy stays crisp.",
-    ],
-  },
-  {
-    slug: "thirty-years-tashkent",
-    title: "30 Years of Sweet Memories Across Uzbekistan",
-    tag: "Our Heritage",
-    date: "September 2026",
-    readTime: "5 min read",
-    author: "Founding Family",
-    image: "/images/story/founder.webp",
-    excerpt:
-      "From our very first vanilla cone in 1996 to 44 favourites today — the story of Uzbekistan's beloved family ice cream maker celebrating three decades.",
-    content: [
-      "In the spring of 1996, the streets of Tashkent were filled with the lively energy of independence and new beginnings. Our founders started in a modest workshop with a simple vow: never compromise on quality, and treat every child as if they were our own.",
-      "Families quickly noticed that Dairy Classic tasted different — richer, cleaner, and full of natural milk flavor. Word of mouth spread from neighborhood mahallas across the entire city.",
-      "Thirty years later, many of those children are now parents sharing SuperTwist cones and Classic Cassatta cakes with their own children. We are deeply humbled to be part of the nation's birthdays, family dinners, and sunny summer afternoons.",
-    ],
-  },
+  { slug: "fresh-milk-process", image: "/images/story/factory.webp" },
+  { slug: "chocolate-crunch-secret", image: "/images/scenes/creamica-burst.webp" },
+  { slug: "thirty-years-tashkent", image: "/images/story/founder.webp" },
 ];
 
 export default async function BlogPage() {
   const t = await getTranslations();
+  const articles = ARTICLES.map((a) => ({
+    ...a,
+    title: t(`blog.items.${a.slug}.title`),
+    tag: t(`blog.items.${a.slug}.tag`),
+    date: t(`blog.items.${a.slug}.date`),
+    readTime: t(`blog.items.${a.slug}.readTime`),
+    excerpt: t(`blog.items.${a.slug}.excerpt`),
+    author: t(`blogPage.articles.${a.slug}.author`),
+    content: t.raw(`blogPage.articles.${a.slug}.content`) as string[],
+  }));
+  const [featured, ...rest] = articles;
 
   return (
     <div className="bg-surface min-h-screen pt-28 pb-24 md:pt-36 md:pb-32">
@@ -71,7 +38,7 @@ export default async function BlogPage() {
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-6 flex items-center gap-2 text-xs font-semibold text-muted">
           <TransitionLink href="/" className="hover:text-primary transition-colors">
-            Home
+            {t("common.home")}
           </TransitionLink>
           <span>/</span>
           <span className="text-primary">{t("nav.blog")}</span>
@@ -89,17 +56,17 @@ export default async function BlogPage() {
             {t("blog.title")}
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted max-w-xl leading-relaxed">
-            Discover behind-the-scenes stories, artisanal crafting secrets, and updates from Uzbekistan&apos;s heritage ice cream brand.
+            {t("blogPage.intro")}
           </p>
         </div>
 
         {/* Featured Story */}
-        <div className="mb-16 rounded-[2.5rem] border border-line/60 bg-white p-6 sm:p-10 shadow-xs hover:shadow-xl transition-all">
+        <div id={featured.slug} className="mb-16 scroll-mt-28 rounded-[2.5rem] border border-line/60 bg-white p-6 sm:p-10 shadow-xs hover:shadow-xl transition-all">
           <div className="grid gap-8 lg:grid-cols-2 items-center">
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-surface-2">
               <Image
-                src={ARTICLES[0].image}
-                alt={ARTICLES[0].title}
+                src={featured.image}
+                alt={featured.title}
                 fill
                 sizes="(min-width: 1024px) 45vw, 90vw"
                 className="object-cover transition-transform duration-700 hover:scale-105"
@@ -109,22 +76,22 @@ export default async function BlogPage() {
             <div>
               <div className="flex items-center gap-3 text-xs font-semibold">
                 <span className="rounded-full bg-accent/15 px-3 py-1 font-display text-accent font-bold uppercase tracking-wider">
-                  {ARTICLES[0].tag}
+                  {featured.tag}
                 </span>
-                <span className="text-muted">{ARTICLES[0].date}</span>
+                <span className="text-muted">{featured.date}</span>
                 <span className="text-muted">·</span>
-                <span className="text-muted">{ARTICLES[0].readTime}</span>
+                <span className="text-muted">{featured.readTime}</span>
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-primary mt-4 leading-snug">
-                {ARTICLES[0].title}
+                {featured.title}
               </h2>
               <p className="mt-4 text-sm sm:text-base text-muted leading-relaxed">
-                {ARTICLES[0].excerpt}
+                {featured.excerpt}
               </p>
               <div className="mt-6 border-t border-line/60 pt-6">
-                <p className="text-xs font-semibold text-muted">Author: {ARTICLES[0].author}</p>
+                <p className="text-xs font-semibold text-muted">{t("common.author", { author: featured.author })}</p>
                 <div className="mt-4 space-y-3 text-sm text-primary/80 leading-relaxed">
-                  {ARTICLES[0].content.map((p, i) => (
+                  {featured.content.map((p, i) => (
                     <p key={i}>{p}</p>
                   ))}
                 </div>
@@ -135,10 +102,11 @@ export default async function BlogPage() {
 
         {/* Additional Articles Grid */}
         <div className="grid gap-8 sm:grid-cols-2">
-          {ARTICLES.slice(1).map((art) => (
+          {rest.map((art) => (
             <article
               key={art.slug}
-              className="flex flex-col justify-between rounded-3xl border border-line/60 bg-white p-6 sm:p-8 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
+              id={art.slug}
+              className="scroll-mt-28 flex flex-col justify-between rounded-3xl border border-line/60 bg-white p-6 sm:p-8 shadow-xs hover:shadow-xl transition-all hover:-translate-y-1"
             >
               <div>
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-surface-2 mb-6">
@@ -172,8 +140,8 @@ export default async function BlogPage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-line/50 flex items-center justify-between text-xs text-muted">
-                <span>By {art.author}</span>
-                <span className="font-semibold text-accent">Dairy Classic Tashkent</span>
+                <span>{t("common.byAuthor", { author: art.author })}</span>
+                <span className="font-semibold text-accent">{t("common.brandCity")}</span>
               </div>
             </article>
           ))}

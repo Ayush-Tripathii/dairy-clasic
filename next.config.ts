@@ -15,7 +15,7 @@ const legacy: [string, string][] = [
   ["/tubs", "/collection/tubs"],
   ["/about", "/our-story"],
   ["/contact-us", "/contact"],
-  ["/blogs", "/recipes"],
+  ["/blogs", "/blog"],
 ];
 
 const nextConfig: NextConfig = {
@@ -23,6 +23,8 @@ const nextConfig: NextConfig = {
   basePath: isExport ? "/dairy-clasic" : undefined,
   assetPrefix: isExport ? "/dairy-clasic" : undefined,
   trailingSlash: true,
+  // Let phones/laptops on the local network use the dev server (HMR + dev assets).
+  allowedDevOrigins: ["192.168.1.181"],
   turbopack: {
     rules: {
       "*.css": {
