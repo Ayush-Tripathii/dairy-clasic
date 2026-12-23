@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useRef } from "react";
 import { useTranslations } from "next-intl";
-import { gsap, useGSAP } from "@/lib/gsap";
+import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 import { MQ } from "@/lib/motion";
 import { pad2, productHref, products } from "@/lib/catalog";
 import { SplitReveal } from "@/components/motion/SplitReveal";
@@ -61,13 +61,17 @@ export function FreshOffTheLine() {
         scrollTrigger: {
           trigger: root.current,
           pin: pinEl,
+          pinSpacing: true,
           start: "top top",
           end: () => `+=${Math.max(distance(), 600)}`,
           scrub: 0.5,
-          anticipatePin: 1,
           invalidateOnRefresh: true,
         },
       });
+
+      const refresh = () => ScrollTrigger.refresh();
+      document.fonts?.ready.then(refresh);
+      window.addEventListener("load", refresh, { once: true });
 
       tl.to(
         track,
@@ -86,6 +90,10 @@ export function FreshOffTheLine() {
           0,
         );
       }
+
+      return () => {
+        window.removeEventListener("load", refresh);
+      };
     },
     { scope: root },
   );
@@ -102,8 +110,8 @@ export function FreshOffTheLine() {
   const scrollNext = () => scrollByCard(1);
 
   return (
-    <section ref={root} aria-labelledby="fresh-title" className="bg-bg">
-      <div data-pin className="flex min-h-[100svh] h-[100svh] flex-col justify-center gap-5 sm:gap-7 overflow-hidden py-6 md:py-0 md:pt-[calc(var(--header-h)*0.6)]">
+    <section ref={root} aria-labelledby="fresh-title" className="relative isolate z-10 bg-bg">
+      <div data-pin className="relative z-10 flex min-h-[100svh] h-[100svh] flex-col justify-center gap-5 sm:gap-7 overflow-hidden bg-bg py-6 md:py-0 md:pt-[calc(var(--header-h)*0.6)]">
         <div className="container-x flex flex-wrap items-end justify-between gap-4 sm:gap-6">
           <div>
             <p className="eyebrow">{t("eyebrow")}</p>
